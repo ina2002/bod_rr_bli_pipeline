@@ -1,0 +1,217 @@
+﻿candidate_id,criterion_id,theta_plus_free
+United States,Economic capability,0.0
+United States,Military capability,0.0
+United States,Resilience,0.0
+United States,Future resources,0.0
+United States,Economic relationships,0.6169792694965449
+United States,Defence networks,0.3830207305034551
+United States,Diplomatic influence,0.0
+United States,Cultural influence,0.0
+China,Economic capability,0.0
+China,Military capability,0.0
+China,Resilience,0.0
+China,Future resources,0.0
+China,Economic relationships,1.0
+China,Defence networks,0.0
+China,Diplomatic influence,0.0
+China,Cultural influence,0.0
+India,Economic capability,0.0
+India,Military capability,0.0
+India,Resilience,0.5119453924914674
+India,Future resources,0.0
+India,Economic relationships,0.0
+India,Defence networks,0.0
+India,Diplomatic influence,0.48805460750853263
+India,Cultural influence,0.0
+Japan,Economic capability,0.0
+Japan,Military capability,0.0
+Japan,Resilience,0.0
+Japan,Future resources,0.0
+Japan,Economic relationships,0.0
+Japan,Defence networks,0.19354838709677416
+Japan,Diplomatic influence,0.8064516129032258
+Japan,Cultural influence,0.0
+Russia,Economic capability,0.0
+Russia,Military capability,0.0
+Russia,Resilience,1.0
+Russia,Future resources,0.0
+Russia,Economic relationships,0.0
+Russia,Defence networks,0.0
+Russia,Diplomatic influence,0.0
+Russia,Cultural influence,0.0
+Australia,Economic capability,0.0
+Australia,Military capability,0.0
+Australia,Resilience,0.0
+Australia,Future resources,0.0
+Australia,Economic relationships,0.0
+Australia,Defence networks,0.19354838709677416
+Australia,Diplomatic influence,0.8064516129032258
+Australia,Cultural influence,0.0
+South Korea,Economic capability,0.0
+South Korea,Military capability,0.0
+South Korea,Resilience,0.0
+South Korea,Future resources,0.0
+South Korea,Economic relationships,0.0
+South Korea,Defence networks,0.19354838709677416
+South Korea,Diplomatic influence,0.8064516129032258
+South Korea,Cultural influence,0.0
+Singapore,Economic capability,0.0
+Singapore,Military capability,0.0
+Singapore,Resilience,0.0
+Singapore,Future resources,0.0
+Singapore,Economic relationships,0.0
+Singapore,Defence networks,0.19354838709677416
+Singapore,Diplomatic influence,0.8064516129032258
+Singapore,Cultural influence,0.0
+Indonesia,Economic capability,0.0
+Indonesia,Military capability,0.0
+Indonesia,Resilience,0.0
+Indonesia,Future resources,0.0
+Indonesia,Economic relationships,0.0
+Indonesia,Defence networks,0.19354838709677416
+Indonesia,Diplomatic influence,0.8064516129032258
+Indonesia,Cultural influence,0.0
+Malaysia,Economic capability,0.0
+Malaysia,Military capability,0.0
+Malaysia,Resilience,0.0
+Malaysia,Future resources,0.0
+Malaysia,Economic relationships,0.0
+Malaysia,Defence networks,0.19354838709677416
+Malaysia,Diplomatic influence,0.8064516129032258
+Malaysia,Cultural influence,0.0
+Thailand,Economic capability,0.0
+Thailand,Military capability,0.0
+Thailand,Resilience,0.0
+Thailand,Future resources,0.0
+Thailand,Economic relationships,0.0
+Thailand,Defence networks,0.19354838709677416
+Thailand,Diplomatic influence,0.8064516129032258
+Thailand,Cultural influence,0.0
+Vietnam,Economic capability,0.0
+Vietnam,Military capability,0.0
+Vietnam,Resilience,0.0
+Vietnam,Future resources,0.0
+Vietnam,Economic relationships,0.0
+Vietnam,Defence networks,0.19354838709677416
+Vietnam,Diplomatic influence,0.8064516129032258
+Vietnam,Cultural influence,0.0
+New Zealand,Economic capability,0.0
+New Zealand,Military capability,0.0
+New Zealand,Resilience,1.0
+New Zealand,Future resources,0.0
+New Zealand,Economic relationships,0.0
+New Zealand,Defence networks,0.0
+New Zealand,Diplomatic influence,0.0
+New Zealand,Cultural influence,0.0
+Taiwan,Economic capability,0.0
+Taiwan,Military capability,0.0
+Taiwan,Resilience,1.0
+Taiwan,Future resources,0.0
+Taiwan,Economic relationships,0.0
+Taiwan,Defence networks,0.0
+Taiwan,Diplomatic influence,0.0
+Taiwan,Cultural influence,0.0
+Philippines,Economic capability,0.0
+Philippines,Military capability,0.0
+Philippines,Resilience,0.0
+Philippines,Future resources,0.0
+Philippines,Economic relationships,0.0
+Philippines,Defence networks,0.19354838709677416
+Philippines,Diplomatic influence,0.8064516129032258
+Philippines,Cultural influence,0.0
+Pakistan,Economic capability,0.0
+Pakistan,Military capability,0.0
+Pakistan,Resilience,0.5119453924914674
+Pakistan,Future resources,0.0
+Pakistan,Economic relationships,0.0
+Pakistan,Defence networks,0.0
+Pakistan,Diplomatic influence,0.48805460750853263
+Pakistan,Cultural influence,0.0
+North Korea,Economic capability,0.0
+North Korea,Military capability,0.0
+North Korea,Resilience,1.0
+North Korea,Future resources,0.0
+North Korea,Economic relationships,0.0
+North Korea,Defence networks,0.0
+North Korea,Diplomatic influence,0.0
+North Korea,Cultural influence,0.0
+Brunei,Economic capability,0.0
+Brunei,Military capability,0.0
+Brunei,Resilience,0.5119453924914674
+Brunei,Future resources,0.0
+Brunei,Economic relationships,0.0
+Brunei,Defence networks,0.0
+Brunei,Diplomatic influence,0.48805460750853263
+Brunei,Cultural influence,0.0
+Cambodia,Economic capability,0.0
+Cambodia,Military capability,0.0
+Cambodia,Resilience,0.0
+Cambodia,Future resources,0.0
+Cambodia,Economic relationships,0.0
+Cambodia,Defence networks,0.19354838709677416
+Cambodia,Diplomatic influence,0.8064516129032258
+Cambodia,Cultural influence,0.0
+Bangladesh,Economic capability,0.0
+Bangladesh,Military capability,0.0
+Bangladesh,Resilience,0.5119453924914674
+Bangladesh,Future resources,0.0
+Bangladesh,Economic relationships,0.0
+Bangladesh,Defence networks,0.0
+Bangladesh,Diplomatic influence,0.48805460750853263
+Bangladesh,Cultural influence,0.0
+Sri Lanka,Economic capability,0.0
+Sri Lanka,Military capability,0.0
+Sri Lanka,Resilience,1.0
+Sri Lanka,Future resources,0.0
+Sri Lanka,Economic relationships,0.0
+Sri Lanka,Defence networks,0.0
+Sri Lanka,Diplomatic influence,0.0
+Sri Lanka,Cultural influence,0.0
+Laos,Economic capability,0.0
+Laos,Military capability,0.0
+Laos,Resilience,0.0
+Laos,Future resources,0.0
+Laos,Economic relationships,0.0
+Laos,Defence networks,0.0
+Laos,Diplomatic influence,1.0
+Laos,Cultural influence,0.0
+Myanmar,Economic capability,0.0
+Myanmar,Military capability,0.0
+Myanmar,Resilience,0.0
+Myanmar,Future resources,0.0
+Myanmar,Economic relationships,0.0
+Myanmar,Defence networks,0.0
+Myanmar,Diplomatic influence,1.0
+Myanmar,Cultural influence,0.0
+Mongolia,Economic capability,0.0
+Mongolia,Military capability,0.0
+Mongolia,Resilience,1.0
+Mongolia,Future resources,0.0
+Mongolia,Economic relationships,0.0
+Mongolia,Defence networks,0.0
+Mongolia,Diplomatic influence,0.0
+Mongolia,Cultural influence,0.0
+Nepal,Economic capability,0.0
+Nepal,Military capability,0.0
+Nepal,Resilience,1.0
+Nepal,Future resources,0.0
+Nepal,Economic relationships,0.0
+Nepal,Defence networks,0.0
+Nepal,Diplomatic influence,0.0
+Nepal,Cultural influence,0.0
+Timor-Leste,Economic capability,0.0
+Timor-Leste,Military capability,0.0
+Timor-Leste,Resilience,0.0
+Timor-Leste,Future resources,0.0
+Timor-Leste,Economic relationships,0.0
+Timor-Leste,Defence networks,0.0
+Timor-Leste,Diplomatic influence,1.0
+Timor-Leste,Cultural influence,0.0
+Papua New Guinea,Economic capability,0.0
+Papua New Guinea,Military capability,0.0
+Papua New Guinea,Resilience,1.0
+Papua New Guinea,Future resources,0.0
+Papua New Guinea,Economic relationships,0.0
+Papua New Guinea,Defence networks,0.0
+Papua New Guinea,Diplomatic influence,0.0
+Papua New Guinea,Cultural influence,0.0

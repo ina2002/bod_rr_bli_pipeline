@@ -1,0 +1,217 @@
+﻿candidate_id,criterion_id,theta_absolute
+United States,Economic capability,0.20000000000000007
+United States,Military capability,0.22499999999999998
+United States,Resilience,0.1
+United States,Future resources,0.07500000000000008
+United States,Economic relationships,0.09999999999999999
+United States,Defence networks,0.1
+United States,Diplomatic influence,0.1
+United States,Cultural influence,0.1
+China,Economic capability,0.175
+China,Military capability,0.175
+China,Resilience,0.1
+China,Future resources,0.1
+China,Economic relationships,0.17499999999999996
+China,Defence networks,0.05
+China,Diplomatic influence,0.15000000000000002
+China,Cultural influence,0.07499999999999997
+India,Economic capability,0.175
+India,Military capability,0.175
+India,Resilience,0.12499999999999996
+India,Future resources,0.1
+India,Economic relationships,0.12499999999999996
+India,Defence networks,0.05
+India,Diplomatic influence,0.15000000000000002
+India,Cultural influence,0.1
+Japan,Economic capability,0.14999999999999994
+Japan,Military capability,0.175
+Japan,Resilience,0.1
+Japan,Future resources,0.05
+Japan,Economic relationships,0.15
+Japan,Defence networks,0.12499999999999997
+Japan,Diplomatic influence,0.15000000000000002
+Japan,Cultural influence,0.1
+Russia,Economic capability,0.15
+Russia,Military capability,0.175
+Russia,Resilience,0.15000000000000002
+Russia,Future resources,0.1
+Russia,Economic relationships,0.09999999999999999
+Russia,Defence networks,0.1
+Russia,Diplomatic influence,0.12500000000000003
+Russia,Cultural influence,0.1
+Australia,Economic capability,0.14999999999999994
+Australia,Military capability,0.175
+Australia,Resilience,0.1
+Australia,Future resources,0.05
+Australia,Economic relationships,0.15
+Australia,Defence networks,0.12499999999999997
+Australia,Diplomatic influence,0.15000000000000002
+Australia,Cultural influence,0.1
+South Korea,Economic capability,0.14999999999999994
+South Korea,Military capability,0.175
+South Korea,Resilience,0.1
+South Korea,Future resources,0.05
+South Korea,Economic relationships,0.15
+South Korea,Defence networks,0.12499999999999997
+South Korea,Diplomatic influence,0.15000000000000002
+South Korea,Cultural influence,0.1
+Singapore,Economic capability,0.14999999999999997
+Singapore,Military capability,0.175
+Singapore,Resilience,0.1
+Singapore,Future resources,0.05
+Singapore,Economic relationships,0.175
+Singapore,Defence networks,0.1
+Singapore,Diplomatic influence,0.15000000000000002
+Singapore,Cultural influence,0.1
+Indonesia,Economic capability,0.12499999999999999
+Indonesia,Military capability,0.175
+Indonesia,Resilience,0.12499999999999997
+Indonesia,Future resources,0.07499999999999997
+Indonesia,Economic relationships,0.15
+Indonesia,Defence networks,0.1
+Indonesia,Diplomatic influence,0.15000000000000002
+Indonesia,Cultural influence,0.1
+Malaysia,Economic capability,0.14999999999999994
+Malaysia,Military capability,0.175
+Malaysia,Resilience,0.1
+Malaysia,Future resources,0.05
+Malaysia,Economic relationships,0.15
+Malaysia,Defence networks,0.1
+Malaysia,Diplomatic influence,0.15000000000000002
+Malaysia,Cultural influence,0.12499999999999997
+Thailand,Economic capability,0.14999999999999994
+Thailand,Military capability,0.175
+Thailand,Resilience,0.12499999999999997
+Thailand,Future resources,0.05
+Thailand,Economic relationships,0.15
+Thailand,Defence networks,0.1
+Thailand,Diplomatic influence,0.15000000000000002
+Thailand,Cultural influence,0.1
+Vietnam,Economic capability,0.12499999999999999
+Vietnam,Military capability,0.175
+Vietnam,Resilience,0.12499999999999996
+Vietnam,Future resources,0.07499999999999997
+Vietnam,Economic relationships,0.15
+Vietnam,Defence networks,0.1
+Vietnam,Diplomatic influence,0.15000000000000002
+Vietnam,Cultural influence,0.1
+New Zealand,Economic capability,0.14999999999999994
+New Zealand,Military capability,0.175
+New Zealand,Resilience,0.15000000000000002
+New Zealand,Future resources,0.05
+New Zealand,Economic relationships,0.15
+New Zealand,Defence networks,0.1
+New Zealand,Diplomatic influence,0.12499999999999997
+New Zealand,Cultural influence,0.1
+Taiwan,Economic capability,0.175
+Taiwan,Military capability,0.19999999999999996
+Taiwan,Resilience,0.15000000000000002
+Taiwan,Future resources,0.05
+Taiwan,Economic relationships,0.15
+Taiwan,Defence networks,0.07499999999999997
+Taiwan,Diplomatic influence,0.1
+Taiwan,Cultural influence,0.1
+Philippines,Economic capability,0.12499999999999999
+Philippines,Military capability,0.175
+Philippines,Resilience,0.12499999999999997
+Philippines,Future resources,0.07499999999999997
+Philippines,Economic relationships,0.15
+Philippines,Defence networks,0.1
+Philippines,Diplomatic influence,0.15000000000000002
+Philippines,Cultural influence,0.1
+Pakistan,Economic capability,0.12499999999999999
+Pakistan,Military capability,0.175
+Pakistan,Resilience,0.12499999999999999
+Pakistan,Future resources,0.1
+Pakistan,Economic relationships,0.12499999999999999
+Pakistan,Defence networks,0.1
+Pakistan,Diplomatic influence,0.15000000000000002
+Pakistan,Cultural influence,0.1
+North Korea,Economic capability,0.175
+North Korea,Military capability,0.2
+North Korea,Resilience,0.15000000000000002
+North Korea,Future resources,0.1
+North Korea,Economic relationships,0.09999999999999999
+North Korea,Defence networks,0.1
+North Korea,Diplomatic influence,0.1
+North Korea,Cultural influence,0.07500000000000001
+Brunei,Economic capability,0.14999999999999994
+Brunei,Military capability,0.175
+Brunei,Resilience,0.12499999999999997
+Brunei,Future resources,0.05
+Brunei,Economic relationships,0.15
+Brunei,Defence networks,0.1
+Brunei,Diplomatic influence,0.15000000000000002
+Brunei,Cultural influence,0.1
+Cambodia,Economic capability,0.14999999999999994
+Cambodia,Military capability,0.175
+Cambodia,Resilience,0.12499999999999997
+Cambodia,Future resources,0.05
+Cambodia,Economic relationships,0.15
+Cambodia,Defence networks,0.1
+Cambodia,Diplomatic influence,0.15000000000000002
+Cambodia,Cultural influence,0.1
+Bangladesh,Economic capability,0.15
+Bangladesh,Military capability,0.175
+Bangladesh,Resilience,0.12500000000000003
+Bangladesh,Future resources,0.1
+Bangladesh,Economic relationships,0.09999999999999999
+Bangladesh,Defence networks,0.1
+Bangladesh,Diplomatic influence,0.15000000000000002
+Bangladesh,Cultural influence,0.1
+Sri Lanka,Economic capability,0.12499999999999999
+Sri Lanka,Military capability,0.175
+Sri Lanka,Resilience,0.15000000000000002
+Sri Lanka,Future resources,0.1
+Sri Lanka,Economic relationships,0.125
+Sri Lanka,Defence networks,0.1
+Sri Lanka,Diplomatic influence,0.12499999999999997
+Sri Lanka,Cultural influence,0.1
+Laos,Economic capability,0.14999999999999994
+Laos,Military capability,0.175
+Laos,Resilience,0.12499999999999997
+Laos,Future resources,0.05
+Laos,Economic relationships,0.15
+Laos,Defence networks,0.1
+Laos,Diplomatic influence,0.15000000000000002
+Laos,Cultural influence,0.1
+Myanmar,Economic capability,0.12499999999999999
+Myanmar,Military capability,0.175
+Myanmar,Resilience,0.12499999999999997
+Myanmar,Future resources,0.1
+Myanmar,Economic relationships,0.15
+Myanmar,Defence networks,0.07499999999999997
+Myanmar,Diplomatic influence,0.15000000000000002
+Myanmar,Cultural influence,0.1
+Mongolia,Economic capability,0.175
+Mongolia,Military capability,0.175
+Mongolia,Resilience,0.15000000000000002
+Mongolia,Future resources,0.05
+Mongolia,Economic relationships,0.12499999999999993
+Mongolia,Defence networks,0.1
+Mongolia,Diplomatic influence,0.12499999999999993
+Mongolia,Cultural influence,0.1
+Nepal,Economic capability,0.15
+Nepal,Military capability,0.175
+Nepal,Resilience,0.15000000000000002
+Nepal,Future resources,0.1
+Nepal,Economic relationships,0.09999999999999999
+Nepal,Defence networks,0.1
+Nepal,Diplomatic influence,0.12500000000000003
+Nepal,Cultural influence,0.1
+Timor-Leste,Economic capability,0.175
+Timor-Leste,Military capability,0.175
+Timor-Leste,Resilience,0.12499999999999993
+Timor-Leste,Future resources,0.05
+Timor-Leste,Economic relationships,0.15
+Timor-Leste,Defence networks,0.07499999999999994
+Timor-Leste,Diplomatic influence,0.15000000000000002
+Timor-Leste,Cultural influence,0.1
+Papua New Guinea,Economic capability,0.175
+Papua New Guinea,Military capability,0.14999999999999994
+Papua New Guinea,Resilience,0.15000000000000002
+Papua New Guinea,Future resources,0.1
+Papua New Guinea,Economic relationships,0.15
+Papua New Guinea,Defence networks,0.05
+Papua New Guinea,Diplomatic influence,0.12499999999999997
+Papua New Guinea,Cultural influence,0.1

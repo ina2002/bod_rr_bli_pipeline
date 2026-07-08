@@ -1,0 +1,244 @@
+﻿candidate_id,raw_criterion,raw_value
+United States,Comprehensive power,80.5
+China,Comprehensive power,73.7
+India,Comprehensive power,40.0
+Japan,Comprehensive power,38.8
+Russia,Comprehensive power,32.1
+Australia,Comprehensive power,31.8
+South Korea,Comprehensive power,31.5
+Singapore,Comprehensive power,26.8
+Indonesia,Comprehensive power,22.5
+Malaysia,Comprehensive power,20.6
+Thailand,Comprehensive power,20.1
+Vietnam,Comprehensive power,19.9
+New Zealand,Comprehensive power,16.8
+Taiwan,Comprehensive power,15.7
+Philippines,Comprehensive power,15.2
+Pakistan,Comprehensive power,14.5
+North Korea,Comprehensive power,12.8
+Brunei,Comprehensive power,10.6
+Cambodia,Comprehensive power,9.5
+Bangladesh,Comprehensive power,9.0
+Sri Lanka,Comprehensive power,7.8
+Laos,Comprehensive power,7.2
+Myanmar,Comprehensive power,7.1
+Mongolia,Comprehensive power,6.0
+Nepal,Comprehensive power,5.0
+Timor-Leste,Comprehensive power,4.8
+Papua New Guinea,Comprehensive power,4.6
+United States,Economic capability,87.8
+China,Economic capability,86.0
+India,Economic capability,27.1
+Japan,Economic capability,25.4
+Russia,Economic capability,13.3
+Australia,Economic capability,12.4
+South Korea,Economic capability,18.3
+Singapore,Economic capability,15.1
+Indonesia,Economic capability,10.1
+Malaysia,Economic capability,8.1
+Thailand,Economic capability,8.0
+Vietnam,Economic capability,7.3
+New Zealand,Economic capability,5.9
+Taiwan,Economic capability,13.2
+Philippines,Economic capability,5.4
+Pakistan,Economic capability,2.8
+North Korea,Economic capability,2.5
+Brunei,Economic capability,3.4
+Cambodia,Economic capability,2.4
+Bangladesh,Economic capability,3.2
+Sri Lanka,Economic capability,1.9
+Laos,Economic capability,1.4
+Myanmar,Economic capability,1.2
+Mongolia,Economic capability,1.8
+Nepal,Economic capability,1.0
+Timor-Leste,Economic capability,0.4
+Papua New Guinea,Economic capability,0.7
+United States,Military capability,88.9
+China,Military capability,70.6
+India,Military capability,48.0
+Japan,Military capability,30.1
+Russia,Military capability,55.4
+Australia,Military capability,26.1
+South Korea,Military capability,33.2
+Singapore,Military capability,25.0
+Indonesia,Military capability,15.9
+Malaysia,Military capability,10.1
+Thailand,Military capability,14.8
+Vietnam,Military capability,19.9
+New Zealand,Military capability,10.3
+Taiwan,Military capability,20.8
+Philippines,Military capability,10.2
+Pakistan,Military capability,23.6
+North Korea,Military capability,31.1
+Brunei,Military capability,5.0
+Cambodia,Military capability,5.6
+Bangladesh,Military capability,5.2
+Sri Lanka,Military capability,6.1
+Laos,Military capability,1.9
+Myanmar,Military capability,6.1
+Mongolia,Military capability,2.3
+Nepal,Military capability,3.0
+Timor-Leste,Military capability,0.3
+Papua New Guinea,Military capability,0.6
+United States,Resilience,84.3
+China,Resilience,70.0
+India,Resilience,55.5
+Japan,Resilience,34.3
+Russia,Resilience,69.6
+Australia,Resilience,42.5
+South Korea,Resilience,34.8
+Singapore,Resilience,29.1
+Indonesia,Resilience,34.5
+Malaysia,Resilience,32.1
+Thailand,Resilience,29.4
+Vietnam,Resilience,23.9
+New Zealand,Resilience,39.3
+Taiwan,Resilience,27.4
+Philippines,Resilience,22.0
+Pakistan,Resilience,29.1
+North Korea,Resilience,39.9
+Brunei,Resilience,31.0
+Cambodia,Resilience,15.3
+Bangladesh,Resilience,25.3
+Sri Lanka,Resilience,24.6
+Laos,Resilience,18.2
+Myanmar,Resilience,14.5
+Mongolia,Resilience,23.8
+Nepal,Resilience,17.7
+Timor-Leste,Resilience,17.0
+Papua New Guinea,Resilience,21.8
+United States,Future resources,77.3
+China,Future resources,73.9
+India,Future resources,55.1
+Japan,Future resources,11.3
+Russia,Future resources,21.3
+Australia,Future resources,9.8
+South Korea,Future resources,11.0
+Singapore,Future resources,7.7
+Indonesia,Future resources,12.8
+Malaysia,Future resources,6.5
+Thailand,Future resources,5.2
+Vietnam,Future resources,8.5
+New Zealand,Future resources,3.7
+Taiwan,Future resources,7.4
+Philippines,Future resources,6.3
+Pakistan,Future resources,12.2
+North Korea,Future resources,4.7
+Brunei,Future resources,2.3
+Cambodia,Future resources,2.0
+Bangladesh,Future resources,7.0
+Sri Lanka,Future resources,2.7
+Laos,Future resources,0.8
+Myanmar,Future resources,2.0
+Mongolia,Future resources,1.6
+Nepal,Future resources,1.6
+Timor-Leste,Future resources,0.0
+Papua New Guinea,Future resources,0.7
+United States,Economic relationships,56.8
+China,Economic relationships,95.6
+India,Economic relationships,19.7
+Japan,Economic relationships,36.9
+Russia,Economic relationships,8.3
+Australia,Economic relationships,24.2
+South Korea,Economic relationships,28.4
+Singapore,Economic relationships,32.5
+Indonesia,Economic relationships,18.5
+Malaysia,Economic relationships,19.7
+Thailand,Economic relationships,18.9
+Vietnam,Economic relationships,19.8
+New Zealand,Economic relationships,11.5
+Taiwan,Economic relationships,16.7
+Philippines,Economic relationships,10.6
+Pakistan,Economic relationships,3.9
+North Korea,Economic relationships,0.6
+Brunei,Economic relationships,8.6
+Cambodia,Economic relationships,8.7
+Bangladesh,Economic relationships,2.2
+Sri Lanka,Economic relationships,2.6
+Laos,Economic relationships,7.2
+Myanmar,Economic relationships,6.1
+Mongolia,Economic relationships,1.7
+Nepal,Economic relationships,0.9
+Timor-Leste,Economic relationships,0.9
+Papua New Guinea,Economic relationships,2.6
+United States,Defence networks,81.4
+China,Defence networks,18.9
+India,Defence networks,16.4
+Japan,Defence networks,56.5
+Russia,Defence networks,23.1
+Australia,Defence networks,62.6
+South Korea,Defence networks,40.5
+Singapore,Defence networks,26.8
+Indonesia,Defence networks,14.8
+Malaysia,Defence networks,13.8
+Thailand,Defence networks,17.6
+Vietnam,Defence networks,12.0
+New Zealand,Defence networks,30.3
+Taiwan,Defence networks,9.9
+Philippines,Defence networks,18.2
+Pakistan,Defence networks,13.8
+North Korea,Defence networks,9.8
+Brunei,Defence networks,4.0
+Cambodia,Defence networks,9.4
+Bangladesh,Defence networks,5.8
+Sri Lanka,Defence networks,4.6
+Laos,Defence networks,4.2
+Myanmar,Defence networks,1.2
+Mongolia,Defence networks,2.5
+Nepal,Defence networks,3.7
+Timor-Leste,Defence networks,0.0
+Papua New Guinea,Defence networks,0.3
+United States,Diplomatic influence,82.7
+China,Diplomatic influence,97.7
+India,Diplomatic influence,70.8
+Japan,Diplomatic influence,85.4
+Russia,Diplomatic influence,57.7
+Australia,Diplomatic influence,65.7
+South Korea,Diplomatic influence,66.5
+Singapore,Diplomatic influence,56.9
+Indonesia,Diplomatic influence,67.2
+Malaysia,Diplomatic influence,58.8
+Thailand,Diplomatic influence,52.1
+Vietnam,Diplomatic influence,59.5
+New Zealand,Diplomatic influence,37.8
+Taiwan,Diplomatic influence,16.6
+Philippines,Diplomatic influence,48.8
+Pakistan,Diplomatic influence,32.8
+North Korea,Diplomatic influence,12.2
+Brunei,Diplomatic influence,33.5
+Cambodia,Diplomatic influence,34.8
+Bangladesh,Diplomatic influence,26.5
+Sri Lanka,Diplomatic influence,21.2
+Laos,Diplomatic influence,27.9
+Myanmar,Diplomatic influence,24.6
+Mongolia,Diplomatic influence,19.7
+Nepal,Diplomatic influence,13.5
+Timor-Leste,Diplomatic influence,25.3
+Papua New Guinea,Diplomatic influence,15.1
+United States,Cultural influence,84.2
+China,Cultural influence,58.7
+India,Cultural influence,41.5
+Japan,Cultural influence,48.5
+Russia,Cultural influence,16.9
+Australia,Cultural influence,33.2
+South Korea,Cultural influence,29.5
+Singapore,Cultural influence,28.6
+Indonesia,Cultural influence,22.1
+Malaysia,Cultural influence,32.9
+Thailand,Cultural influence,28.8
+Vietnam,Cultural influence,17.6
+New Zealand,Cultural influence,11.4
+Taiwan,Cultural influence,11.6
+Philippines,Cultural influence,13.2
+Pakistan,Cultural influence,5.0
+North Korea,Cultural influence,1.3
+Brunei,Cultural influence,7.4
+Cambodia,Cultural influence,7.0
+Bangladesh,Cultural influence,7.1
+Sri Lanka,Cultural influence,6.7
+Laos,Cultural influence,4.4
+Myanmar,Cultural influence,7.0
+Mongolia,Cultural influence,2.5
+Nepal,Cultural influence,5.0
+Timor-Leste,Cultural influence,2.7
+Papua New Guinea,Cultural influence,2.2

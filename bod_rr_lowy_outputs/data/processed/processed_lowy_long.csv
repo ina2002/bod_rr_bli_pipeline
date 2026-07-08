@@ -1,0 +1,217 @@
+﻿candidate_id,criterion_id,x_value
+United States,Economic capability,0.8781
+China,Economic capability,0.8601
+India,Economic capability,0.2711
+Japan,Economic capability,0.2541
+Russia,Economic capability,0.1331
+Australia,Economic capability,0.1241
+South Korea,Economic capability,0.18309999999999998
+Singapore,Economic capability,0.15109999999999998
+Indonesia,Economic capability,0.1011
+Malaysia,Economic capability,0.0811
+Thailand,Economic capability,0.0801
+Vietnam,Economic capability,0.0731
+New Zealand,Economic capability,0.05910000000000001
+Taiwan,Economic capability,0.1321
+Philippines,Economic capability,0.05410000000000001
+Pakistan,Economic capability,0.028099999999999997
+North Korea,Economic capability,0.0251
+Brunei,Economic capability,0.034100000000000005
+Cambodia,Economic capability,0.0241
+Bangladesh,Economic capability,0.032100000000000004
+Sri Lanka,Economic capability,0.0191
+Laos,Economic capability,0.014099999999999998
+Myanmar,Economic capability,0.0121
+Mongolia,Economic capability,0.0181
+Nepal,Economic capability,0.0101
+Timor-Leste,Economic capability,0.0041
+Papua New Guinea,Economic capability,0.0070999999999999995
+United States,Military capability,0.8891
+China,Military capability,0.7061
+India,Military capability,0.48009999999999997
+Japan,Military capability,0.3011
+Russia,Military capability,0.5540999999999999
+Australia,Military capability,0.2611
+South Korea,Military capability,0.3321
+Singapore,Military capability,0.2501
+Indonesia,Military capability,0.1591
+Malaysia,Military capability,0.1011
+Thailand,Military capability,0.1481
+Vietnam,Military capability,0.19909999999999997
+New Zealand,Military capability,0.10310000000000001
+Taiwan,Military capability,0.2081
+Philippines,Military capability,0.1021
+Pakistan,Military capability,0.2361
+North Korea,Military capability,0.3111
+Brunei,Military capability,0.050100000000000006
+Cambodia,Military capability,0.0561
+Bangladesh,Military capability,0.05210000000000001
+Sri Lanka,Military capability,0.0611
+Laos,Military capability,0.0191
+Myanmar,Military capability,0.0611
+Mongolia,Military capability,0.0231
+Nepal,Military capability,0.0301
+Timor-Leste,Military capability,0.0031
+Papua New Guinea,Military capability,0.0061
+United States,Resilience,0.8431
+China,Resilience,0.7001
+India,Resilience,0.5551
+Japan,Resilience,0.34309999999999996
+Russia,Resilience,0.6960999999999999
+Australia,Resilience,0.4251
+South Korea,Resilience,0.34809999999999997
+Singapore,Resilience,0.2911
+Indonesia,Resilience,0.34509999999999996
+Malaysia,Resilience,0.3211
+Thailand,Resilience,0.2941
+Vietnam,Resilience,0.23909999999999998
+New Zealand,Resilience,0.39309999999999995
+Taiwan,Resilience,0.27409999999999995
+Philippines,Resilience,0.2201
+Pakistan,Resilience,0.2911
+North Korea,Resilience,0.39909999999999995
+Brunei,Resilience,0.3101
+Cambodia,Resilience,0.15309999999999999
+Bangladesh,Resilience,0.2531
+Sri Lanka,Resilience,0.2461
+Laos,Resilience,0.18209999999999998
+Myanmar,Resilience,0.14509999999999998
+Mongolia,Resilience,0.2381
+Nepal,Resilience,0.17709999999999998
+Timor-Leste,Resilience,0.1701
+Papua New Guinea,Resilience,0.2181
+United States,Future resources,0.7731
+China,Future resources,0.7391000000000001
+India,Future resources,0.5511
+Japan,Future resources,0.1131
+Russia,Future resources,0.21309999999999998
+Australia,Future resources,0.0981
+South Korea,Future resources,0.1101
+Singapore,Future resources,0.0771
+Indonesia,Future resources,0.1281
+Malaysia,Future resources,0.0651
+Thailand,Future resources,0.05210000000000001
+Vietnam,Future resources,0.08510000000000001
+New Zealand,Future resources,0.03710000000000001
+Taiwan,Future resources,0.07410000000000001
+Philippines,Future resources,0.0631
+Pakistan,Future resources,0.1221
+North Korea,Future resources,0.0471
+Brunei,Future resources,0.0231
+Cambodia,Future resources,0.0201
+Bangladesh,Future resources,0.07010000000000001
+Sri Lanka,Future resources,0.027100000000000003
+Laos,Future resources,0.0081
+Myanmar,Future resources,0.0201
+Mongolia,Future resources,0.0161
+Nepal,Future resources,0.0161
+Timor-Leste,Future resources,0.0001
+Papua New Guinea,Future resources,0.0070999999999999995
+United States,Economic relationships,0.5680999999999999
+China,Economic relationships,0.9561
+India,Economic relationships,0.19709999999999997
+Japan,Economic relationships,0.3691
+Russia,Economic relationships,0.08310000000000001
+Australia,Economic relationships,0.24209999999999998
+South Korea,Economic relationships,0.28409999999999996
+Singapore,Economic relationships,0.3251
+Indonesia,Economic relationships,0.1851
+Malaysia,Economic relationships,0.19709999999999997
+Thailand,Economic relationships,0.18909999999999996
+Vietnam,Economic relationships,0.1981
+New Zealand,Economic relationships,0.11510000000000001
+Taiwan,Economic relationships,0.16709999999999997
+Philippines,Economic relationships,0.1061
+Pakistan,Economic relationships,0.0391
+North Korea,Economic relationships,0.0061
+Brunei,Economic relationships,0.0861
+Cambodia,Economic relationships,0.0871
+Bangladesh,Economic relationships,0.0221
+Sri Lanka,Economic relationships,0.0261
+Laos,Economic relationships,0.07210000000000001
+Myanmar,Economic relationships,0.0611
+Mongolia,Economic relationships,0.0171
+Nepal,Economic relationships,0.0091
+Timor-Leste,Economic relationships,0.0091
+Papua New Guinea,Economic relationships,0.0261
+United States,Defence networks,0.8141
+China,Defence networks,0.18909999999999996
+India,Defence networks,0.16409999999999997
+Japan,Defence networks,0.5650999999999999
+Russia,Defence networks,0.2311
+Australia,Defence networks,0.6261
+South Korea,Defence networks,0.4051
+Singapore,Defence networks,0.2681
+Indonesia,Defence networks,0.1481
+Malaysia,Defence networks,0.1381
+Thailand,Defence networks,0.1761
+Vietnam,Defence networks,0.1201
+New Zealand,Defence networks,0.3031
+Taiwan,Defence networks,0.09910000000000001
+Philippines,Defence networks,0.18209999999999998
+Pakistan,Defence networks,0.1381
+North Korea,Defence networks,0.0981
+Brunei,Defence networks,0.040100000000000004
+Cambodia,Defence networks,0.0941
+Bangladesh,Defence networks,0.0581
+Sri Lanka,Defence networks,0.0461
+Laos,Defence networks,0.042100000000000005
+Myanmar,Defence networks,0.0121
+Mongolia,Defence networks,0.0251
+Nepal,Defence networks,0.03710000000000001
+Timor-Leste,Defence networks,0.0001
+Papua New Guinea,Defence networks,0.0031
+United States,Diplomatic influence,0.8271000000000001
+China,Diplomatic influence,0.9771
+India,Diplomatic influence,0.7081
+Japan,Diplomatic influence,0.8541000000000001
+Russia,Diplomatic influence,0.5771000000000001
+Australia,Diplomatic influence,0.6571
+South Korea,Diplomatic influence,0.6651
+Singapore,Diplomatic influence,0.5690999999999999
+Indonesia,Diplomatic influence,0.6721
+Malaysia,Diplomatic influence,0.5881
+Thailand,Diplomatic influence,0.5211
+Vietnam,Diplomatic influence,0.5951
+New Zealand,Diplomatic influence,0.37809999999999994
+Taiwan,Diplomatic influence,0.1661
+Philippines,Diplomatic influence,0.4881
+Pakistan,Diplomatic influence,0.32809999999999995
+North Korea,Diplomatic influence,0.1221
+Brunei,Diplomatic influence,0.3351
+Cambodia,Diplomatic influence,0.34809999999999997
+Bangladesh,Diplomatic influence,0.2651
+Sri Lanka,Diplomatic influence,0.21209999999999998
+Laos,Diplomatic influence,0.27909999999999996
+Myanmar,Diplomatic influence,0.2461
+Mongolia,Diplomatic influence,0.19709999999999997
+Nepal,Diplomatic influence,0.1351
+Timor-Leste,Diplomatic influence,0.2531
+Papua New Guinea,Diplomatic influence,0.15109999999999998
+United States,Cultural influence,0.8421000000000001
+China,Cultural influence,0.5871000000000001
+India,Cultural influence,0.41509999999999997
+Japan,Cultural influence,0.4851
+Russia,Cultural influence,0.16909999999999997
+Australia,Cultural influence,0.3321
+South Korea,Cultural influence,0.2951
+Singapore,Cultural influence,0.2861
+Indonesia,Cultural influence,0.2211
+Malaysia,Cultural influence,0.32909999999999995
+Thailand,Cultural influence,0.2881
+Vietnam,Cultural influence,0.1761
+New Zealand,Cultural influence,0.11410000000000001
+Taiwan,Cultural influence,0.1161
+Philippines,Cultural influence,0.1321
+Pakistan,Cultural influence,0.050100000000000006
+North Korea,Cultural influence,0.0131
+Brunei,Cultural influence,0.07410000000000001
+Cambodia,Cultural influence,0.07010000000000001
+Bangladesh,Cultural influence,0.0711
+Sri Lanka,Cultural influence,0.0671
+Laos,Cultural influence,0.04410000000000001
+Myanmar,Cultural influence,0.07010000000000001
+Mongolia,Cultural influence,0.0251
+Nepal,Cultural influence,0.050100000000000006
+Timor-Leste,Cultural influence,0.027100000000000003
+Papua New Guinea,Cultural influence,0.0221

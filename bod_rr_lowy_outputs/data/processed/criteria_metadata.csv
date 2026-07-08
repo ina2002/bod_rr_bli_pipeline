@@ -1,0 +1,9 @@
+﻿criterion_id,raw_scale,model_scale,official_weight,eps_shift
+Economic capability,"Lowy distance-to-frontier score, 0--100",raw_score / 100 + eps_shift,0.175,0.0001
+Military capability,"Lowy distance-to-frontier score, 0--100",raw_score / 100 + eps_shift,0.175,0.0001
+Resilience,"Lowy distance-to-frontier score, 0--100",raw_score / 100 + eps_shift,0.1,0.0001
+Future resources,"Lowy distance-to-frontier score, 0--100",raw_score / 100 + eps_shift,0.1,0.0001
+Economic relationships,"Lowy distance-to-frontier score, 0--100",raw_score / 100 + eps_shift,0.15,0.0001
+Defence networks,"Lowy distance-to-frontier score, 0--100",raw_score / 100 + eps_shift,0.1,0.0001
+Diplomatic influence,"Lowy distance-to-frontier score, 0--100",raw_score / 100 + eps_shift,0.1,0.0001
+Cultural influence,"Lowy distance-to-frontier score, 0--100",raw_score / 100 + eps_shift,0.1,0.0001
