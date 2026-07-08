@@ -1,0 +1,12 @@
+﻿raw_criterion,topic,negative_indicator,raw_min,raw_max
+Civic Engagement,Governance,False,23.65,68.0
+Community,Community,False,79.5,98.5
+Education,Education,False,48.0,429.6666666666667
+Enviroment,,False,45.95,74.35
+Health,Health,False,52.2375,85.9125
+Housing,Housing,False,0.8,27.0
+Income,Income,False,9338.0,492967.5
+Jobs,Jobs,False,23.814285714285713,9942.585714285713
+Life Satisfaction,Life satisfaction,False,5.04,8.05
+Safety,Safety,False,21.883333333333336,64.375
+Work-Life Balance,Work-life balance,False,0.15000000000000002,25.8

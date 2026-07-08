@@ -1,0 +1,2130 @@
+﻿candidate_id,raw_criterion,raw_value
+Austria,Enviroment,12.2
+Greece,Enviroment,14.5
+Iceland,Enviroment,6.4
+Switzerland,Enviroment,10.1
+Brazil,Enviroment,11.7
+Belgium,Housing,0.7
+Korea,Housing,2.5
+Sweden,Housing,0.0
+Russia,Housing,13.8
+OECD - Total,Housing,3.0
+Costa Rica,Housing,2.3
+Denmark,Education,82.0
+Greece,Education,76.0
+Italy,Education,63.0
+Switzerland,Education,89.0
+France,Education,81.0
+Italy,Education,61.0
+New Zealand,Education,80.0
+Norway,Education,82.0
+Slovak Republic,Education,93.0
+Sweden,Education,83.0
+Israel,Education,87.0
+OECD - Total,Education,78.0
+Canada,Education,94.0
+Czechia,Education,93.0
+Iceland,Education,78.0
+Italy,Education,65.0
+Luxembourg,Education,74.0
+New Zealand,Education,82.0
+United Kingdom,Education,83.0
+United States,Education,92.0
+Chile,Education,68.0
+Latvia,Education,93.0
+Russia,Education,96.0
+Lithuania,Education,94.0
+Costa Rica,Education,43.0
+Finland,Work-Life Balance,3.6
+Greece,Work-Life Balance,4.5
+New Zealand,Work-Life Balance,14.0
+Slovak Republic,Work-Life Balance,4.2
+Spain,Work-Life Balance,2.5
+Türkiye,Work-Life Balance,25.0
+Brazil,Work-Life Balance,5.6
+Italy,Work-Life Balance,4.3
+Luxembourg,Work-Life Balance,3.4
+Poland,Work-Life Balance,6.7
+Türkiye,Work-Life Balance,27.2
+Latvia,Work-Life Balance,2.4
+Russia,Work-Life Balance,0.2
+OECD - Total,Work-Life Balance,13.8
+Austria,Work-Life Balance,2.4
+Finland,Work-Life Balance,2.1
+Iceland,Work-Life Balance,5.0
+Ireland,Work-Life Balance,1.7
+Sweden,Work-Life Balance,0.5
+United Kingdom,Work-Life Balance,6.3
+Chile,Work-Life Balance,5.0
+South Africa,Work-Life Balance,10.4
+Lithuania,Work-Life Balance,1.0
+Costa Rica,Work-Life Balance,27.9
+Australia,Jobs,73.0
+Czechia,Jobs,74.0
+France,Jobs,65.0
+Germany,Jobs,77.0
+Japan,Jobs,77.0
+Korea,Jobs,66.0
+Luxembourg,Jobs,67.0
+United Kingdom,Jobs,75.0
+United States,Jobs,67.0
+Estonia,Jobs,74.0
+Slovenia,Jobs,71.0
+Korea,Jobs,75.0
+Luxembourg,Jobs,70.0
+Slovak Republic,Jobs,73.0
+Switzerland,Jobs,84.0
+United States,Jobs,72.0
+Slovenia,Jobs,74.0
+Canada,Jobs,67.0
+Czechia,Jobs,67.0
+France,Jobs,62.0
+Germany,Jobs,73.0
+Ireland,Jobs,63.0
+Italy,Jobs,49.0
+Luxembourg,Jobs,64.0
+Brazil,Jobs,47.0
+OECD - Total,Jobs,59.0
+Finland,Jobs,71.0
+Australia,Safety,67.0
+Finland,Safety,88.0
+France,Safety,74.0
+Ireland,Safety,76.0
+Japan,Safety,77.0
+Mexico,Safety,42.0
+Portugal,Safety,83.0
+Slovak Republic,Safety,76.0
+Slovenia,Safety,91.0
+Belgium,Safety,66.0
+Luxembourg,Safety,89.0
+Netherlands,Safety,95.0
+Norway,Safety,98.0
+Slovak Republic,Safety,86.0
+United States,Safety,88.0
+France,Safety,70.0
+Slovak Republic,Safety,67.0
+Spain,Safety,75.0
+Türkiye,Safety,45.0
+United Kingdom,Safety,77.0
+Estonia,Safety,71.0
+Russia,Safety,55.0
+Lithuania,Safety,69.0
+Costa Rica,Safety,59.0
+Mexico,Safety,26.8
+Netherlands,Safety,0.6
+Spain,Safety,0.7
+Türkiye,Safety,1.0
+Australia,Safety,1.3
+Czechia,Safety,0.8
+Denmark,Safety,0.7
+Finland,Safety,1.8
+France,Safety,0.6
+Mexico,Safety,50.5
+Netherlands,Safety,0.8
+Slovak Republic,Safety,1.0
+Denmark,Safety,0.4
+Germany,Safety,0.3
+Hungary,Safety,0.7
+Iceland,Safety,1.2
+New Zealand,Safety,1.0
+Slovak Republic,Safety,0.6
+Türkiye,Safety,0.5
+Lithuania,Safety,4.0
+Costa Rica,Safety,10.0
+Denmark,Income,33774.0
+France,Income,34375.0
+Ireland,Income,29488.0
+Portugal,Income,24877.0
+Russia,Income,19546.0
+Costa Rica,Income,16517.0
+Austria,Income,309637.0
+Greece,Income,148323.0
+Hungary,Income,150296.0
+Italy,Income,295020.0
+United States,Income,684500.0
+Czechia,Housing,23.4
+Greece,Housing,21.8
+Luxembourg,Housing,20.7
+Portugal,Housing,19.6
+Latvia,Housing,20.8
+Finland,Jobs,2.2
+France,Jobs,3.1
+Japan,Jobs,2.7
+Netherlands,Jobs,2.5
+Spain,Jobs,15.8
+United States,Jobs,4.2
+Australia,Health,83.0
+Belgium,Health,82.1
+Denmark,Health,81.5
+New Zealand,Health,82.1
+Slovak Republic,Health,77.8
+Sweden,Health,83.2
+Türkiye,Health,78.6
+South Africa,Health,64.2
+France,Health,79.9
+Greece,Health,79.2
+Mexico,Health,72.2
+Netherlands,Health,80.6
+United States,Health,76.3
+Brazil,Health,72.2
+Estonia,Health,74.5
+Czechia,Health,82.2
+Finland,Health,84.8
+OECD - Total,Health,83.6
+Colombia,Health,76.7
+Netherlands,Life Satisfaction,7.5
+Estonia,Life Satisfaction,6.5
+Germany,Life Satisfaction,7.4
+Iceland,Life Satisfaction,7.4
+Ireland,Life Satisfaction,6.9
+Korea,Life Satisfaction,5.4
+Türkiye,Life Satisfaction,4.3
+Chile,Life Satisfaction,6.2
+Austria,Life Satisfaction,7.3
+Canada,Life Satisfaction,7.0
+Greece,Life Satisfaction,5.6
+Spain,Life Satisfaction,6.6
+Türkiye,Life Satisfaction,5.4
+Finland,Life Satisfaction,8.5
+Italy,Life Satisfaction,7.1
+New Zealand,Life Satisfaction,7.3
+United States,Life Satisfaction,7.5
+Brazil,Life Satisfaction,6.9
+Denmark,Life Satisfaction,7.5
+Greece,Life Satisfaction,5.7
+Luxembourg,Life Satisfaction,7.3
+Estonia,Life Satisfaction,6.1
+Israel,Life Satisfaction,7.2
+OECD - Total,Life Satisfaction,6.6
+Lithuania,Life Satisfaction,6.2
+Costa Rica,Life Satisfaction,6.5
+Czechia,Jobs,0.5
+Belgium,Jobs,2.3
+Italy,Jobs,4.8
+Switzerland,Jobs,1.7
+Latvia,Jobs,2.2
+Austria,Jobs,1.5
+Belgium,Jobs,2.5
+Canada,Jobs,0.6
+Finland,Jobs,1.3
+Iceland,Jobs,0.8
+Japan,Jobs,1.0
+United States,Jobs,0.5
+Czechia,Jobs,0.6
+Portugal,Jobs,2.4
+Israel,Jobs,0.2
+Colombia,Jobs,0.7
+Australia,Jobs,55206.0
+Denmark,Jobs,58430.0
+Hungary,Jobs,25409.0
+Italy,Jobs,37769.0
+New Zealand,Jobs,45269.0
+Norway,Jobs,55780.0
+Israel,Jobs,39322.0
+Korea,Community,80.0
+Türkiye,Community,85.0
+France,Community,92.0
+Hungary,Community,92.0
+Finland,Community,98.0
+France,Community,96.0
+Germany,Community,89.0
+Iceland,Community,98.0
+New Zealand,Community,95.0
+Poland,Community,95.0
+Spain,Community,94.0
+United Kingdom,Community,96.0
+Brazil,Community,80.0
+South Africa,Community,89.0
+Austria,Community,96.0
+Finland,Community,100.0
+France,Community,97.0
+Korea,Community,86.0
+Norway,Community,98.0
+Spain,Community,97.0
+Türkiye,Community,93.0
+Latvia,Community,97.0
+Russia,Community,93.0
+Belgium,Community,88.0
+Hungary,Community,96.0
+Japan,Community,90.0
+Luxembourg,Community,91.0
+Norway,Community,94.0
+Israel,Community,95.0
+Colombia,Community,83.0
+Colombia,Community,92.0
+Lithuania,Community,96.0
+Lithuania,Community,88.0
+Denmark,Housing,1.9
+Iceland,Housing,1.6
+Japan,Housing,1.9
+Portugal,Housing,1.7
+Lithuania,Housing,1.5
+Costa Rica,Housing,1.2
+Canada,Health,89.0
+Czechia,Health,62.0
+Hungary,Health,58.0
+Iceland,Health,77.0
+Japan,Health,37.0
+Russia,Health,43.0
+Denmark,Health,72.0
+Finland,Health,69.0
+Germany,Health,66.0
+Greece,Health,81.0
+Japan,Health,38.0
+Korea,Health,38.0
+Spain,Health,78.0
+Estonia,Health,59.0
+Russia,Health,49.0
+OECD - Total,Health,71.0
+Luxembourg,Health,70.0
+Norway,Health,73.0
+Slovak Republic,Health,61.0
+Israel,Health,72.0
+Slovenia,Health,64.0
+Iceland,Health,86.0
+Italy,Health,80.0
+Netherlands,Health,86.0
+Poland,Health,74.0
+Austria,Health,61.0
+Belgium,Health,57.0
+France,Health,58.0
+Greece,Health,78.0
+Korea,Health,26.0
+Netherlands,Health,60.0
+OECD - Total,Health,58.0
+Costa Rica,Health,77.0
+Australia,Civic Engagement,2.7
+Belgium,Civic Engagement,2.0
+Canada,Civic Engagement,2.9
+Finland,Civic Engagement,2.2
+Greece,Civic Engagement,1.8
+Iceland,Civic Engagement,2.1
+Italy,Civic Engagement,2.5
+Korea,Civic Engagement,2.9
+Portugal,Civic Engagement,1.5
+United Kingdom,Civic Engagement,3.1
+Hungary,Education,479.0
+Ireland,Education,505.0
+Italy,Education,477.0
+Japan,Education,520.0
+Korea,Education,520.0
+Israel,Education,465.0
+Latvia,Education,447.0
+Austria,Education,489.0
+Czechia,Education,490.0
+Finland,Education,503.0
+Greece,Education,445.0
+Iceland,Education,472.0
+Ireland,Education,501.0
+Türkiye,Education,458.0
+Estonia,Education,521.0
+Israel,Education,452.0
+Denmark,Education,506.0
+Hungary,Education,481.0
+Ireland,Education,508.0
+Poland,Education,518.0
+Switzerland,Education,502.0
+Türkiye,Education,467.0
+United States,Education,498.0
+Chile,Education,439.0
+Slovenia,Education,512.0
+Iceland,Education,510.0
+Slovak Republic,Education,511.0
+Switzerland,Education,539.0
+Chile,Education,502.0
+Israel,Education,529.0
+Russia,Education,510.0
+Austria,Education,440.0
+Denmark,Education,462.0
+Iceland,Education,437.0
+Italy,Education,436.0
+Israel,Education,407.0
+Latvia,Education,493.0
+Australia,Work-Life Balance,14.36
+France,Work-Life Balance,16.2
+Hungary,Work-Life Balance,15.08
+Finland,Work-Life Balance,15.3
+Germany,Work-Life Balance,15.7
+Italy,Work-Life Balance,16.9
+Türkiye,Work-Life Balance,14.8
+United Kingdom,Work-Life Balance,15.0
+Estonia,Work-Life Balance,15.4
+Austria,Work-Life Balance,14.31
+Germany,Work-Life Balance,15.57
+Ireland,Work-Life Balance,14.41
+Italy,Work-Life Balance,15.52
+Belgium,Civic Engagement,88.0
+Finland,Civic Engagement,69.0
+Ireland,Civic Engagement,63.0
+Luxembourg,Civic Engagement,90.0
+Sweden,Civic Engagement,87.0
+United States,Civic Engagement,65.0
+South Africa,Civic Engagement,66.0
+Australia,Enviroment,92.0
+Canada,Enviroment,90.0
+Spain,Enviroment,76.0
+United States,Enviroment,88.0
+Israel,Enviroment,77.0
+Russia,Enviroment,62.0
+Slovenia,Enviroment,93.0
+Belgium,Enviroment,81.0
+Korea,Enviroment,80.0
+Mexico,Enviroment,78.0
+Netherlands,Enviroment,95.0
+Türkiye,Enviroment,64.0
+United Kingdom,Enviroment,80.0
+Czechia,Enviroment,86.0
+Denmark,Enviroment,92.0
+Ireland,Enviroment,81.0
+New Zealand,Enviroment,84.0
+Norway,Enviroment,98.0
+Poland,Enviroment,82.0
+Slovak Republic,Enviroment,80.0
+Spain,Enviroment,77.0
+Sweden,Enviroment,97.0
+Türkiye,Enviroment,60.0
+Russia,Enviroment,59.0
+Denmark,Education,19.0
+Finland,Education,19.0
+Chile,Education,17.0
+Finland,Education,20.0
+Korea,Education,17.0
+Poland,Education,18.0
+Switzerland,Education,17.0
+Latvia,Education,19.0
+Lithuania,Education,18.0
+Australia,Enviroment,6.7
+Canada,Enviroment,7.1
+Denmark,Enviroment,10.0
+Norway,Enviroment,6.7
+Latvia,Enviroment,12.7
+OECD - Total,Enviroment,14.0
+Finland,Housing,0.4
+Germany,Housing,0.1
+Ireland,Housing,0.2
+Italy,Housing,0.6
+United Kingdom,Housing,0.5
+United States,Housing,0.1
+Chile,Housing,9.4
+Latvia,Housing,11.2
+Canada,Housing,0.2
+New Zealand,Education,81.0
+Portugal,Education,55.0
+Türkiye,Education,42.0
+Brazil,Education,57.0
+Latvia,Education,89.0
+Belgium,Education,78.0
+Hungary,Education,87.0
+Iceland,Education,74.0
+Korea,Education,92.0
+Portugal,Education,52.0
+Spain,Education,60.0
+Chile,Education,67.0
+Latvia,Education,86.0
+Australia,Education,84.0
+Austria,Education,83.0
+Finland,Education,94.0
+Korea,Education,87.0
+Mexico,Education,41.0
+Türkiye,Education,38.0
+Israel,Education,89.0
+Slovenia,Education,89.0
+Colombia,Education,59.0
+Lithuania,Education,91.0
+Costa Rica,Education,41.0
+Australia,Work-Life Balance,12.5
+Hungary,Work-Life Balance,1.5
+Sweden,Work-Life Balance,0.9
+Israel,Work-Life Balance,14.1
+Latvia,Work-Life Balance,1.6
+South Africa,Work-Life Balance,15.4
+Austria,Work-Life Balance,8.1
+Canada,Work-Life Balance,5.3
+Denmark,Work-Life Balance,2.1
+Finland,Work-Life Balance,5.2
+Germany,Work-Life Balance,5.7
+Ireland,Work-Life Balance,7.8
+United States,Work-Life Balance,13.9
+South Africa,Work-Life Balance,19.7
+France,Work-Life Balance,5.2
+Luxembourg,Work-Life Balance,2.0
+Norway,Work-Life Balance,0.6
+Switzerland,Work-Life Balance,0.3
+Costa Rica,Work-Life Balance,12.7
+South Africa,Jobs,39.0
+Austria,Jobs,76.0
+Czechia,Jobs,81.0
+Denmark,Jobs,77.0
+Finland,Jobs,74.0
+Greece,Jobs,65.0
+Ireland,Jobs,73.0
+South Africa,Jobs,44.0
+Austria,Jobs,68.0
+Belgium,Jobs,61.0
+Iceland,Jobs,75.0
+Japan,Jobs,71.0
+Korea,Jobs,57.0
+Mexico,Jobs,45.0
+Norway,Jobs,73.0
+Portugal,Jobs,67.0
+United States,Jobs,62.0
+Costa Rica,Jobs,55.0
+Australia,Safety,54.0
+Austria,Safety,86.0
+Greece,Safety,69.0
+Iceland,Safety,85.0
+Türkiye,Safety,59.0
+Brazil,Safety,45.0
+Estonia,Safety,79.0
+Russia,Safety,64.0
+OECD - Total,Safety,74.0
+Austria,Safety,89.0
+Canada,Safety,88.0
+Finland,Safety,96.0
+France,Safety,78.0
+Greece,Safety,79.0
+Hungary,Safety,83.0
+Ireland,Safety,86.0
+Spain,Safety,86.0
+Sweden,Safety,90.0
+Türkiye,Safety,72.0
+Latvia,Safety,87.0
+Denmark,Safety,77.0
+New Zealand,Safety,53.0
+Poland,Safety,63.0
+United States,Safety,69.0
+South Africa,Safety,35.0
+Lithuania,Safety,62.0
+Colombia,Safety,54.0
+Costa Rica,Safety,36.0
+Colombia,Safety,45.0
+Finland,Safety,0.7
+Denmark,Safety,0.5
+Korea,Safety,0.8
+New Zealand,Safety,1.3
+Norway,Safety,0.6
+Chile,Safety,2.4
+Latvia,Safety,3.7
+Russia,Safety,4.8
+OECD - Total,Safety,2.6
+Canada,Safety,1.8
+Greece,Safety,1.6
+Hungary,Safety,1.1
+New Zealand,Safety,1.6
+Norway,Safety,0.7
+Portugal,Safety,1.0
+Türkiye,Safety,1.5
+United Kingdom,Safety,0.2
+United States,Safety,9.5
+Estonia,Safety,3.1
+Russia,Safety,7.7
+OECD - Total,Safety,4.4
+Austria,Safety,0.5
+Czechia,Safety,0.6
+Greece,Safety,0.4
+Japan,Safety,0.2
+Korea,Safety,0.7
+Mexico,Safety,5.5
+Netherlands,Safety,0.4
+Sweden,Safety,0.5
+Brazil,Safety,3.3
+Latvia,Safety,1.9
+South Africa,Safety,3.6
+Colombia,Safety,4.1
+Lithuania,Safety,1.0
+Czechia,Income,26664.0
+Finland,Income,33471.0
+Greece,Income,20791.0
+Hungary,Income,21026.0
+Italy,Income,29431.0
+Japan,Income,28872.0
+Korea,Income,24590.0
+Spain,Income,27155.0
+Lithuania,Income,26976.0
+Finland,Income,230032.0
+Korea,Income,362340.0
+Luxembourg,Income,941162.0
+Netherlands,Income,248599.0
+OECD - Total,Income,323960.0
+Belgium,Housing,20.0
+Denmark,Housing,23.3
+France,Housing,20.7
+Hungary,Housing,19.9
+Ireland,Housing,20.6
+Netherlands,Housing,19.6
+Slovak Republic,Housing,27.4
+Switzerland,Housing,21.4
+Russia,Housing,17.4
+OECD - Total,Housing,20.5
+Mexico,Jobs,4.0
+Portugal,Jobs,8.1
+Türkiye,Jobs,13.0
+Slovenia,Jobs,5.9
+Canada,Health,82.1
+Hungary,Health,76.4
+Korea,Health,83.3
+Poland,Health,78.0
+United Kingdom,Health,81.3
+United States,Health,78.9
+Chile,Health,80.6
+Canada,Health,80.0
+Finland,Health,79.3
+Japan,Health,81.4
+Norway,Health,81.3
+Slovak Republic,Health,74.3
+United Kingdom,Health,79.4
+Israel,Health,81.0
+Russia,Health,68.2
+South Africa,Health,60.7
+Belgium,Health,84.3
+Canada,Health,84.2
+Iceland,Health,84.7
+Ireland,Health,84.7
+Korea,Health,86.3
+Slovak Republic,Health,81.2
+Spain,Health,86.7
+Sweden,Health,84.8
+Brazil,Health,79.6
+Chile,Health,83.4
+Estonia,Health,83.0
+Costa Rica,Health,80.5
+Costa Rica,Health,77.9
+Poland,Life Satisfaction,6.1
+United Kingdom,Life Satisfaction,6.8
+Australia,Life Satisfaction,7.1
+Austria,Life Satisfaction,7.1
+Denmark,Life Satisfaction,7.4
+Finland,Life Satisfaction,7.7
+Poland,Life Satisfaction,6.3
+Slovak Republic,Life Satisfaction,6.5
+Germany,Life Satisfaction,7.3
+Italy,Life Satisfaction,6.5
+Mexico,Life Satisfaction,5.6
+New Zealand,Life Satisfaction,7.4
+Norway,Life Satisfaction,7.3
+Portugal,Life Satisfaction,5.6
+Switzerland,Life Satisfaction,7.5
+Estonia,Life Satisfaction,6.6
+Belgium,Life Satisfaction,7.2
+Denmark,Life Satisfaction,7.6
+Japan,Life Satisfaction,6.5
+Spain,Life Satisfaction,7.1
+Sweden,Life Satisfaction,7.6
+Estonia,Life Satisfaction,7.0
+Latvia,Life Satisfaction,6.6
+Belgium,Life Satisfaction,6.7
+New Zealand,Life Satisfaction,7.2
+Poland,Life Satisfaction,6.0
+Sweden,Life Satisfaction,7.2
+Slovenia,Life Satisfaction,6.5
+Colombia,Life Satisfaction,5.7
+Costa Rica,Life Satisfaction,7.1
+Denmark,Jobs,0.9
+Iceland,Jobs,0.7
+Türkiye,Jobs,3.3
+Estonia,Jobs,1.2
+South Africa,Jobs,17.9
+Poland,Jobs,0.6
+Portugal,Jobs,2.2
+Finland,Jobs,1.1
+Germany,Jobs,1.0
+Italy,Jobs,5.3
+Korea,Jobs,0.0
+Netherlands,Jobs,1.0
+Poland,Jobs,0.7
+Spain,Jobs,6.1
+Switzerland,Jobs,1.8
+Estonia,Jobs,1.0
+Latvia,Jobs,1.7
+Russia,Jobs,1.1
+Costa Rica,Jobs,0.8
+Austria,Jobs,53132.0
+Canada,Jobs,55342.0
+Japan,Jobs,38515.0
+Luxembourg,Jobs,65854.0
+Mexico,Jobs,16230.0
+Spain,Jobs,37922.0
+Switzerland,Jobs,64824.0
+United Kingdom,Jobs,47147.0
+Latvia,Jobs,29876.0
+Greece,Community,78.0
+Netherlands,Community,94.0
+Estonia,Community,95.0
+Latvia,Community,92.0
+Netherlands,Community,96.0
+OECD - Total,Community,90.0
+Denmark,Community,97.0
+Netherlands,Community,92.0
+Türkiye,Community,88.0
+Canada,Community,94.0
+Czechia,Community,99.0
+Hungary,Community,95.0
+New Zealand,Community,93.0
+Portugal,Community,95.0
+Switzerland,Community,95.0
+Brazil,Community,90.0
+Israel,Community,96.0
+Netherlands,Community,93.0
+New Zealand,Community,96.0
+Switzerland,Community,94.0
+United Kingdom,Community,93.0
+Chile,Community,88.0
+Slovenia,Community,95.0
+Lithuania,Community,89.0
+Colombia,Community,80.0
+Korea,Housing,1.5
+Mexico,Housing,1.1
+Poland,Housing,1.1
+Sweden,Housing,1.7
+Switzerland,Housing,1.9
+Estonia,Housing,1.7
+Russia,Housing,1.0
+Slovenia,Housing,1.6
+OECD - Total,Housing,1.7
+Belgium,Health,74.0
+Denmark,Health,70.0
+Italy,Health,73.0
+Portugal,Health,50.0
+Spain,Health,75.0
+United Kingdom,Health,73.0
+Chile,Health,60.0
+Israel,Health,74.0
+Slovenia,Health,67.0
+Austria,Health,72.0
+Belgium,Health,76.0
+Italy,Health,76.0
+Chile,Health,64.0
+Slovenia,Health,70.0
+Austria,Health,71.0
+Hungary,Health,55.0
+Netherlands,Health,73.0
+New Zealand,Health,85.0
+Portugal,Health,45.0
+Australia,Health,93.0
+Denmark,Health,82.0
+Hungary,Health,72.0
+Japan,Health,42.0
+Norway,Health,83.0
+Slovak Republic,Health,78.0
+Türkiye,Health,74.0
+United States,Health,95.0
+OECD - Total,Health,79.0
+Czechia,Health,40.0
+Finland,Health,54.0
+Hungary,Health,47.0
+New Zealand,Health,82.0
+Norway,Health,67.0
+Poland,Health,49.0
+Portugal,Health,38.0
+Chile,Health,52.0
+Latvia,Health,25.0
+Colombia,Health,80.0
+Lithuania,Health,46.0
+Lithuania,Health,42.0
+Colombia,Health,84.0
+Lithuania,Health,67.0
+Costa Rica,Health,73.0
+Denmark,Civic Engagement,2.0
+Poland,Civic Engagement,2.6
+Slovak Republic,Civic Engagement,3.0
+Spain,Civic Engagement,1.8
+Chile,Civic Engagement,1.3
+Israel,Civic Engagement,2.5
+Latvia,Civic Engagement,2.2
+Costa Rica,Civic Engagement,1.8
+Latvia,Education,487.0
+Belgium,Education,500.0
+Germany,Education,500.0
+Mexico,Education,416.0
+Norway,Education,497.0
+Slovak Republic,Education,469.0
+Sweden,Education,503.0
+Switzerland,Education,498.0
+Türkiye,Education,462.0
+Chile,Education,438.0
+Japan,Education,519.0
+Korea,Education,517.0
+Netherlands,Education,497.0
+Poland,Education,508.0
+Latvia,Education,482.0
+OECD - Total,Education,485.0
+Austria,Education,493.0
+Belgium,Education,501.0
+Czechia,Education,501.0
+Germany,Education,504.0
+Greece,Education,462.0
+Netherlands,Education,508.0
+Russia,Education,485.0
+OECD - Total,Education,491.0
+Australia,Education,549.0
+Austria,Education,533.0
+Belgium,Education,550.0
+Canada,Education,553.0
+Germany,Education,564.0
+Brazil,Education,470.0
+Estonia,Education,558.0
+OECD - Total,Education,534.0
+Finland,Education,483.0
+France,Education,443.0
+Greece,Education,417.0
+Hungary,Education,420.0
+Japan,Education,465.0
+New Zealand,Education,462.0
+Norway,Education,459.0
+Poland,Education,469.0
+Switzerland,Education,435.0
+United Kingdom,Education,471.0
+United States,Education,460.0
+OECD - Total,Education,445.0
+Colombia,Education,406.0
+Lithuania,Education,432.0
+Costa Rica,Education,413.0
+Costa Rica,Education,476.0
+Costa Rica,Education,392.0
+Canada,Work-Life Balance,14.57
+Greece,Work-Life Balance,15.03
+Ireland,Work-Life Balance,14.54
+Italy,Work-Life Balance,16.47
+New Zealand,Work-Life Balance,14.87
+United Kingdom,Work-Life Balance,14.94
+Estonia,Work-Life Balance,14.98
+OECD - Total,Work-Life Balance,15.07
+Belgium,Work-Life Balance,15.6
+France,Work-Life Balance,16.4
+United States,Work-Life Balance,14.8
+Netherlands,Work-Life Balance,15.67
+OECD - Total,Work-Life Balance,14.84
+Canada,Civic Engagement,68.0
+Italy,Civic Engagement,73.0
+Japan,Civic Engagement,53.0
+Norway,Civic Engagement,78.0
+Portugal,Civic Engagement,49.0
+Spain,Civic Engagement,72.0
+Estonia,Civic Engagement,64.0
+Israel,Civic Engagement,67.0
+Russia,Civic Engagement,68.0
+Colombia,Civic Engagement,53.0
+Czechia,Enviroment,89.0
+Japan,Enviroment,87.0
+Korea,Enviroment,82.0
+Mexico,Enviroment,75.0
+Netherlands,Enviroment,91.0
+Türkiye,Enviroment,62.0
+Australia,Enviroment,93.0
+Finland,Enviroment,96.0
+Greece,Enviroment,69.0
+Japan,Enviroment,89.0
+New Zealand,Enviroment,85.0
+Poland,Enviroment,83.0
+Sweden,Enviroment,98.0
+Latvia,Enviroment,84.0
+Russia,Enviroment,64.0
+Belgium,Enviroment,77.0
+Hungary,Enviroment,79.0
+Korea,Enviroment,84.0
+Netherlands,Enviroment,88.0
+Portugal,Enviroment,88.0
+United States,Enviroment,86.0
+Slovenia,Enviroment,90.0
+OECD - Total,Enviroment,84.0
+Colombia,Enviroment,82.0
+Costa Rica,Enviroment,87.0
+Costa Rica,Enviroment,90.0
+Australia,Education,20.0
+Iceland,Education,18.0
+Italy,Education,16.0
+Korea,Education,18.0
+Norway,Education,18.0
+United Kingdom,Education,16.0
+United States,Education,17.0
+Estonia,Education,17.0
+Russia,Education,16.0
+Canada,Education,17.0
+Iceland,Education,20.0
+Ireland,Education,18.0
+Spain,Education,18.0
+Russia,Education,17.0
+Belgium,Enviroment,12.8
+Ireland,Enviroment,7.8
+Mexico,Enviroment,20.3
+New Zealand,Enviroment,6.0
+Poland,Enviroment,22.8
+Slovak Republic,Enviroment,18.5
+Spain,Enviroment,10.0
+Israel,Enviroment,19.7
+Costa Rica,Enviroment,17.5
+Czechia,Housing,0.5
+Denmark,Housing,0.5
+Hungary,Housing,3.5
+Luxembourg,Housing,0.1
+Norway,Housing,0.0
+Slovak Republic,Housing,1.5
+Spain,Housing,0.3
+Switzerland,Housing,0.0
+Brazil,Housing,6.7
+Slovenia,Housing,0.2
+Lithuania,Housing,11.8
+Austria,Education,86.0
+Belgium,Education,80.0
+Canada,Education,92.0
+Finland,Education,91.0
+Spain,Education,63.0
+United Kingdom,Education,82.0
+Israel,Education,88.0
+Austria,Education,88.0
+Canada,Education,91.0
+Czechia,Education,95.0
+Greece,Education,75.0
+Poland,Education,93.0
+United Kingdom,Education,81.0
+Brazil,Education,53.0
+Russia,Education,94.0
+Belgium,Education,81.0
+Denmark,Education,83.0
+France,Education,82.0
+Germany,Education,86.0
+Greece,Education,78.0
+Norway,Education,83.0
+Portugal,Education,59.0
+Spain,Education,66.0
+Switzerland,Education,88.0
+Brazil,Education,60.0
+Estonia,Education,94.0
+Iceland,Work-Life Balance,11.7
+Poland,Work-Life Balance,4.2
+Portugal,Work-Life Balance,5.6
+United Kingdom,Work-Life Balance,10.8
+United States,Work-Life Balance,10.4
+OECD - Total,Work-Life Balance,10.2
+Belgium,Work-Life Balance,5.8
+Czechia,Work-Life Balance,6.7
+Hungary,Work-Life Balance,2.0
+New Zealand,Work-Life Balance,19.3
+Spain,Work-Life Balance,3.5
+Switzerland,Work-Life Balance,0.4
+Brazil,Work-Life Balance,7.3
+Chile,Work-Life Balance,9.6
+Estonia,Work-Life Balance,3.0
+Belgium,Work-Life Balance,2.6
+Canada,Work-Life Balance,1.2
+Czechia,Work-Life Balance,2.0
+Italy,Work-Life Balance,2.2
+New Zealand,Work-Life Balance,8.6
+Portugal,Work-Life Balance,3.3
+Spain,Work-Life Balance,1.4
+United States,Work-Life Balance,6.6
+Estonia,Work-Life Balance,1.4
+Israel,Work-Life Balance,6.8
+Slovenia,Work-Life Balance,2.9
+OECD - Total,Work-Life Balance,6.0
+Lithuania,Work-Life Balance,0.8
+Austria,Jobs,72.0
+Belgium,Jobs,65.0
+Finland,Jobs,72.0
+Italy,Jobs,58.0
+Portugal,Jobs,69.0
+Brazil,Jobs,57.0
+Chile,Jobs,56.0
+Russia,Jobs,70.0
+Australia,Jobs,77.0
+Germany,Jobs,80.0
+Hungary,Jobs,77.0
+Japan,Jobs,84.0
+Mexico,Jobs,76.0
+Türkiye,Jobs,65.0
+United Kingdom,Jobs,79.0
+Latvia,Jobs,73.0
+Netherlands,Jobs,74.0
+New Zealand,Jobs,72.0
+Poland,Jobs,61.0
+Slovak Republic,Jobs,62.0
+Spain,Jobs,57.0
+Sweden,Jobs,74.0
+Switzerland,Jobs,76.0
+Colombia,Jobs,58.0
+Lithuania,Jobs,72.0
+Colombia,Jobs,45.0
+Costa Rica,Jobs,41.0
+Belgium,Safety,56.0
+Denmark,Safety,85.0
+Germany,Safety,76.0
+Korea,Safety,82.0
+New Zealand,Safety,66.0
+Norway,Safety,93.0
+United States,Safety,78.0
+Israel,Safety,80.0
+Latvia,Safety,72.0
+Japan,Safety,85.0
+Mexico,Safety,54.0
+Portugal,Safety,92.0
+United Kingdom,Safety,80.0
+Brazil,Safety,55.0
+Israel,Safety,83.0
+Russia,Safety,74.0
+Belgium,Safety,47.0
+Greece,Safety,59.0
+Italy,Safety,67.0
+Korea,Safety,77.0
+Mexico,Safety,32.0
+Netherlands,Safety,72.0
+Portugal,Safety,75.0
+Sweden,Safety,68.0
+Brazil,Safety,34.0
+Latvia,Safety,61.0
+Czechia,Safety,77.0
+Lithuania,Safety,56.0
+Belgium,Safety,1.1
+France,Safety,0.4
+Slovak Republic,Safety,0.8
+Estonia,Safety,1.9
+Israel,Safety,1.5
+South Africa,Safety,13.7
+Switzerland,Safety,0.4
+Slovenia,Safety,0.5
+Belgium,Safety,0.8
+France,Safety,0.3
+Luxembourg,Safety,0.2
+Poland,Safety,0.3
+Portugal,Safety,0.4
+Spain,Safety,0.5
+United Kingdom,Safety,0.1
+United States,Safety,2.5
+Chile,Safety,0.7
+Israel,Safety,0.7
+Colombia,Safety,23.1
+Costa Rica,Safety,18.2
+Belgium,Income,34884.0
+Poland,Income,23675.0
+United Kingdom,Income,33049.0
+OECD - Total,Income,30490.0
+Belgium,Income,447607.0
+Ireland,Income,370341.0
+Japan,Income,294735.0
+Chile,Income,135787.0
+Estonia,Income,188627.0
+Latvia,Income,79245.0
+Lithuania,Income,182039.0
+Japan,Housing,21.8
+New Zealand,Housing,25.0
+Poland,Housing,21.2
+United Kingdom,Housing,23.2
+Costa Rica,Housing,17.0
+Greece,Jobs,21.7
+Iceland,Jobs,1.0
+Poland,Jobs,5.0
+Sweden,Jobs,4.4
+Estonia,Jobs,5.4
+Israel,Jobs,4.6
+Latvia,Jobs,6.3
+OECD - Total,Jobs,5.1
+Austria,Health,82.0
+Germany,Health,81.4
+Iceland,Health,83.2
+Ireland,Health,82.8
+Mexico,Health,75.1
+Spain,Health,83.9
+Brazil,Health,75.9
+Latvia,Health,75.5
+Australia,Health,80.9
+Belgium,Health,79.8
+New Zealand,Health,80.3
+Poland,Health,74.1
+Spain,Health,81.1
+Chile,Health,77.9
+Austria,Health,84.2
+France,Health,85.9
+Mexico,Health,78.0
+Türkiye,Health,81.3
+United Kingdom,Health,83.1
+Russia,Health,78.2
+Slovenia,Health,84.5
+South Africa,Health,67.7
+Colombia,Health,79.9
+Lithuania,Health,81.2
+Korea,Life Satisfaction,5.8
+France,Life Satisfaction,6.8
+Spain,Life Satisfaction,6.4
+Belgium,Life Satisfaction,6.8
+Iceland,Life Satisfaction,7.7
+South Africa,Life Satisfaction,5.0
+OECD - Total,Life Satisfaction,6.7
+Australia,Life Satisfaction,7.4
+Austria,Life Satisfaction,7.6
+Czechia,Life Satisfaction,7.6
+Germany,Life Satisfaction,7.8
+Hungary,Life Satisfaction,6.9
+Korea,Life Satisfaction,6.3
+Poland,Life Satisfaction,6.6
+Chile,Life Satisfaction,6.9
+Russia,Life Satisfaction,5.9
+OECD - Total,Life Satisfaction,7.2
+Australia,Life Satisfaction,7.0
+Finland,Life Satisfaction,7.9
+France,Life Satisfaction,6.7
+Ireland,Life Satisfaction,7.0
+Netherlands,Life Satisfaction,7.4
+Spain,Life Satisfaction,6.7
+Switzerland,Life Satisfaction,7.4
+Türkiye,Life Satisfaction,4.8
+Latvia,Life Satisfaction,6.0
+Lithuania,Life Satisfaction,6.6
+Canada,Jobs,0.5
+Greece,Jobs,10.8
+Luxembourg,Jobs,1.7
+Norway,Jobs,0.9
+Portugal,Jobs,2.3
+Spain,Jobs,5.0
+France,Jobs,3.0
+Italy,Jobs,4.4
+Luxembourg,Jobs,1.6
+Netherlands,Jobs,0.9
+United Kingdom,Jobs,1.1
+South Africa,Jobs,15.7
+Australia,Jobs,1.1
+Canada,Jobs,0.4
+Denmark,Jobs,1.2
+Greece,Jobs,13.4
+Hungary,Jobs,1.1
+Iceland,Jobs,0.5
+Japan,Jobs,0.5
+Luxembourg,Jobs,1.9
+Slovak Republic,Jobs,3.0
+South Africa,Jobs,20.8
+Colombia,Jobs,1.6
+Costa Rica,Jobs,1.5
+Finland,Jobs,46230.0
+France,Jobs,45581.0
+Germany,Jobs,53745.0
+Greece,Jobs,27207.0
+Ireland,Jobs,49474.0
+Korea,Jobs,41960.0
+Lithuania,Jobs,31811.0
+Finland,Community,96.0
+France,Community,94.0
+Portugal,Community,87.0
+Brazil,Community,83.0
+OECD - Total,Community,91.0
+Denmark,Community,93.0
+Italy,Community,92.0
+Mexico,Community,77.0
+Türkiye,Community,82.0
+United Kingdom,Community,89.0
+Latvia,Community,89.0
+Australia,Community,94.0
+Czechia,Community,97.0
+Italy,Community,86.0
+Japan,Community,93.0
+Italy,Community,90.0
+Sweden,Community,96.0
+Estonia,Community,96.0
+South Africa,Community,94.0
+Australia,Community,93.0
+Austria,Community,92.0
+Greece,Community,77.0
+Korea,Community,78.0
+Poland,Community,93.0
+Portugal,Community,92.0
+Slovak Republic,Community,95.0
+United States,Community,93.0
+South Africa,Community,90.0
+Czechia,Community,95.0
+Costa Rica,Community,80.0
+Costa Rica,Community,85.0
+Greece,Housing,1.2
+Ireland,Housing,2.1
+Spain,Housing,1.9
+United States,Housing,2.4
+Israel,Housing,1.2
+Mexico,Health,66.0
+Slovak Republic,Health,65.0
+Canada,Health,90.0
+Czechia,Health,64.0
+France,Health,69.0
+Luxembourg,Health,73.0
+Slovak Republic,Health,69.0
+Türkiye,Health,72.0
+Israel,Health,75.0
+Latvia,Health,53.0
+Canada,Health,88.0
+Iceland,Health,72.0
+Poland,Health,57.0
+Chile,Health,56.0
+Germany,Health,80.0
+Greece,Health,87.0
+Ireland,Health,93.0
+Portugal,Health,63.0
+Sweden,Health,87.0
+Switzerland,Health,89.0
+Estonia,Health,78.0
+Israel,Health,89.0
+Slovenia,Health,79.0
+Australia,Health,84.0
+Denmark,Health,62.0
+Ireland,Health,72.0
+Italy,Health,71.0
+Spain,Health,71.0
+Switzerland,Health,71.0
+Israel,Health,79.0
+Colombia,Health,78.0
+Colombia,Health,76.0
+Germany,Civic Engagement,1.8
+Mexico,Civic Engagement,3.2
+New Zealand,Civic Engagement,2.5
+Brazil,Civic Engagement,2.2
+Estonia,Civic Engagement,2.7
+Slovenia,Civic Engagement,2.5
+Colombia,Civic Engagement,1.4
+Greece,Education,453.0
+Netherlands,Education,502.0
+Portugal,Education,492.0
+Brazil,Education,400.0
+Australia,Education,495.0
+Denmark,Education,496.0
+France,Education,490.0
+Norway,Education,486.0
+Slovak Republic,Education,463.0
+Sweden,Education,495.0
+United Kingdom,Education,503.0
+United States,Education,493.0
+Brazil,Education,397.0
+Russia,Education,478.0
+Finland,Education,530.0
+Iceland,Education,491.0
+Japan,Education,521.0
+Korea,Education,522.0
+Portugal,Education,494.0
+Estonia,Education,530.0
+France,Education,550.0
+Hungary,Education,534.0
+Ireland,Education,557.0
+Italy,Education,511.0
+Sweden,Education,549.0
+Canada,Education,485.0
+Czechia,Education,439.0
+Germany,Education,450.0
+Korea,Education,477.0
+Luxembourg,Education,415.0
+Mexico,Education,382.0
+Chile,Education,415.0
+Russia,Education,443.0
+Colombia,Education,402.0
+Lithuania,Education,522.0
+Germany,Work-Life Balance,15.62
+Korea,Work-Life Balance,14.83
+Netherlands,Work-Life Balance,15.45
+Spain,Work-Life Balance,15.75
+Türkiye,Work-Life Balance,14.61
+United States,Work-Life Balance,14.57
+Austria,Work-Life Balance,14.7
+Canada,Work-Life Balance,14.6
+Hungary,Work-Life Balance,15.5
+Japan,Work-Life Balance,14.2
+Korea,Work-Life Balance,15.1
+Norway,Work-Life Balance,15.0
+Australia,Work-Life Balance,13.65
+Belgium,Work-Life Balance,15.33
+New Zealand,Work-Life Balance,14.53
+Poland,Work-Life Balance,14.33
+United Kingdom,Work-Life Balance,14.88
+Austria,Civic Engagement,76.0
+Germany,Civic Engagement,76.0
+Greece,Civic Engagement,58.0
+Korea,Civic Engagement,77.0
+Netherlands,Civic Engagement,79.0
+Türkiye,Civic Engagement,86.0
+United Kingdom,Civic Engagement,68.0
+Chile,Civic Engagement,47.0
+Latvia,Civic Engagement,55.0
+Slovenia,Civic Engagement,53.0
+OECD - Total,Civic Engagement,69.0
+Iceland,Enviroment,97.0
+Portugal,Enviroment,89.0
+South Africa,Enviroment,72.0
+Austria,Enviroment,91.0
+Canada,Enviroment,94.0
+Hungary,Enviroment,83.0
+Ireland,Enviroment,79.0
+Italy,Enviroment,73.0
+Slovak Republic,Enviroment,83.0
+Spain,Enviroment,75.0
+Canada,Enviroment,87.0
+Germany,Enviroment,92.0
+Italy,Enviroment,82.0
+Brazil,Enviroment,71.0
+Israel,Enviroment,79.0
+Latvia,Enviroment,83.0
+South Africa,Enviroment,73.0
+Lithuania,Enviroment,83.0
+Colombia,Enviroment,80.0
+Lithuania,Enviroment,85.0
+Iceland,Education,19.0
+Belgium,Education,19.0
+Czechia,Education,17.0
+New Zealand,Education,17.0
+Australia,Education,21.0
+Belgium,Education,20.0
+Greece,Education,19.0
+Hungary,Education,17.0
+Japan,Education,16.0
+New Zealand,Education,18.0
+Norway,Education,19.0
+United States,Education,18.0
+Chile,Education,18.0
+Israel,Education,16.0
+Finland,Enviroment,5.5
+Germany,Enviroment,12.0
+Hungary,Enviroment,16.7
+Korea,Enviroment,27.3
+Luxembourg,Enviroment,10.0
+Portugal,Enviroment,8.3
+Sweden,Enviroment,5.8
+Türkiye,Enviroment,27.1
+United States,Enviroment,7.7
+Slovenia,Enviroment,17.0
+South Africa,Enviroment,28.5
+Lithuania,Enviroment,10.5
+Austria,Housing,0.8
+France,Housing,0.5
+Portugal,Housing,0.9
+South Africa,Housing,35.9
+Iceland,Education,76.0
+Ireland,Education,85.0
+Sweden,Education,84.0
+Estonia,Education,91.0
+Russia,Education,95.0
+Slovenia,Education,90.0
+Finland,Education,89.0
+Ireland,Education,83.0
+United States,Education,91.0
+Hungary,Education,84.0
+Ireland,Education,88.0
+Netherlands,Education,81.0
+Sweden,Education,85.0
+South Africa,Education,48.0
+OECD - Total,Education,80.0
+Colombia,Education,56.0
+Colombia,Education,61.0
+Lithuania,Education,96.0
+Austria,Work-Life Balance,5.3
+Belgium,Work-Life Balance,4.3
+Czechia,Work-Life Balance,4.5
+Ireland,Work-Life Balance,4.7
+Italy,Work-Life Balance,3.3
+Mexico,Work-Life Balance,27.0
+Norway,Work-Life Balance,1.4
+Chile,Work-Life Balance,7.7
+Estonia,Work-Life Balance,2.2
+Slovenia,Work-Life Balance,5.6
+France,Work-Life Balance,10.2
+Mexico,Work-Life Balance,33.0
+Netherlands,Work-Life Balance,0.6
+Norway,Work-Life Balance,2.1
+Portugal,Work-Life Balance,8.1
+Sweden,Work-Life Balance,1.3
+United Kingdom,Work-Life Balance,15.3
+Israel,Work-Life Balance,21.5
+Australia,Work-Life Balance,6.1
+Denmark,Work-Life Balance,0.1
+Mexico,Work-Life Balance,17.4
+Poland,Work-Life Balance,1.3
+Slovak Republic,Work-Life Balance,2.0
+Brazil,Work-Life Balance,3.6
+Colombia,Work-Life Balance,23.7
+Costa Rica,Work-Life Balance,22.0
+Canada,Jobs,70.0
+Greece,Jobs,56.0
+Mexico,Jobs,59.0
+Netherlands,Jobs,78.0
+New Zealand,Jobs,77.0
+Norway,Jobs,75.0
+Spain,Jobs,62.0
+Switzerland,Jobs,80.0
+Belgium,Jobs,68.0
+Canada,Jobs,73.0
+France,Jobs,68.0
+Iceland,Jobs,80.0
+Netherlands,Jobs,82.0
+New Zealand,Jobs,81.0
+Portugal,Jobs,72.0
+Sweden,Jobs,77.0
+Israel,Jobs,69.0
+OECD - Total,Jobs,74.0
+Denmark,Jobs,71.0
+Greece,Jobs,47.0
+Türkiye,Jobs,30.0
+United Kingdom,Jobs,72.0
+Estonia,Jobs,72.0
+Israel,Jobs,65.0
+Russia,Jobs,65.0
+South Africa,Jobs,33.0
+Hungary,Jobs,70.0
+Colombia,Jobs,71.0
+Lithuania,Jobs,71.0
+Costa Rica,Jobs,68.0
+Hungary,Safety,74.0
+Italy,Safety,73.0
+Netherlands,Safety,83.0
+Switzerland,Safety,86.0
+United Kingdom,Safety,78.0
+Chile,Safety,41.0
+South Africa,Safety,40.0
+Iceland,Safety,93.0
+Italy,Safety,79.0
+Korea,Safety,87.0
+Chile,Safety,53.0
+Estonia,Safety,90.0
+Slovenia,Safety,95.0
+Canada,Safety,67.0
+Finland,Safety,80.0
+Germany,Safety,69.0
+Ireland,Safety,67.0
+Norway,Safety,89.0
+Switzerland,Safety,81.0
+Chile,Safety,30.0
+Israel,Safety,77.0
+Costa Rica,Safety,47.0
+Greece,Safety,1.0
+Iceland,Safety,0.3
+Ireland,Safety,0.5
+Italy,Safety,0.5
+Sweden,Safety,1.1
+United States,Safety,6.0
+Germany,Safety,0.4
+Ireland,Safety,0.8
+Italy,Safety,0.7
+Korea,Safety,0.9
+Spain,Safety,0.9
+Israel,Safety,2.4
+Latvia,Safety,5.8
+South Africa,Safety,24.7
+Canada,Safety,0.7
+Ireland,Safety,0.1
+Italy,Safety,0.3
+Russia,Safety,2.2
+Slovenia,Safety,0.3
+OECD - Total,Safety,0.9
+Hungary,Safety,0.9
+Austria,Income,37001.0
+Canada,Income,34421.0
+Germany,Income,38971.0
+New Zealand,Income,39024.0
+Norway,Income,39144.0
+Sweden,Income,33730.0
+Switzerland,Income,39697.0
+United States,Income,51147.0
+Estonia,Income,23784.0
+Latvia,Income,19783.0
+Slovenia,Income,25250.0
+South Africa,Income,9338.0
+Germany,Income,304317.0
+New Zealand,Income,514162.0
+Portugal,Income,255303.0
+Australia,Housing,19.4
+Canada,Housing,22.9
+Italy,Housing,22.5
+Korea,Housing,14.7
+Mexico,Housing,17.8
+Spain,Housing,21.7
+South Africa,Housing,18.1
+Lithuania,Housing,18.4
+Austria,Jobs,2.3
+Belgium,Jobs,2.4
+Czechia,Jobs,2.3
+Hungary,Jobs,3.8
+New Zealand,Jobs,4.5
+Norway,Jobs,2.8
+Australia,Jobs,3.1
+Greece,Health,81.7
+Japan,Health,84.4
+Luxembourg,Health,82.7
+Portugal,Health,81.8
+Switzerland,Health,84.0
+Estonia,Health,78.8
+Russia,Health,73.2
+OECD - Total,Health,81.0
+Czechia,Health,76.4
+Denmark,Health,79.5
+Hungary,Health,73.1
+Italy,Health,81.4
+Korea,Health,80.3
+Portugal,Health,78.7
+Sweden,Health,81.5
+OECD - Total,Health,78.3
+Australia,Health,85.0
+Denmark,Health,83.5
+Germany,Health,83.7
+Greece,Health,84.2
+Japan,Health,87.5
+New Zealand,Health,83.9
+Poland,Health,81.9
+Switzerland,Health,85.8
+United States,Health,81.4
+Latvia,Health,80.1
+Lithuania,Health,76.4
+Lithuania,Health,71.6
+Greece,Life Satisfaction,5.8
+Spain,Life Satisfaction,6.5
+Russia,Life Satisfaction,5.5
+Greece,Life Satisfaction,6.0
+Hungary,Life Satisfaction,6.3
+Italy,Life Satisfaction,6.4
+Estonia,Life Satisfaction,6.3
+Hungary,Life Satisfaction,5.8
+Slovak Republic,Life Satisfaction,6.6
+United Kingdom,Life Satisfaction,6.9
+Brazil,Life Satisfaction,6.0
+Latvia,Life Satisfaction,6.2
+Russia,Life Satisfaction,5.6
+France,Life Satisfaction,7.0
+Norway,Life Satisfaction,7.4
+Portugal,Life Satisfaction,6.7
+Türkiye,Life Satisfaction,5.8
+United Kingdom,Life Satisfaction,7.2
+South Africa,Life Satisfaction,5.6
+Austria,Life Satisfaction,7.2
+Canada,Life Satisfaction,6.9
+Czechia,Life Satisfaction,6.9
+Italy,Life Satisfaction,6.7
+Norway,Life Satisfaction,7.2
+Slovak Republic,Life Satisfaction,6.4
+Chile,Life Satisfaction,6.1
+Russia,Life Satisfaction,5.3
+Luxembourg,Life Satisfaction,7.4
+Ireland,Life Satisfaction,7.3
+Colombia,Life Satisfaction,7.1
+Costa Rica,Life Satisfaction,6.2
+Austria,Jobs,1.3
+Germany,Jobs,1.2
+Japan,Jobs,0.8
+Ireland,Jobs,1.3
+Norway,Jobs,1.0
+Spain,Jobs,4.1
+Switzerland,Jobs,1.6
+OECD - Total,Jobs,1.3
+Austria,Jobs,1.2
+Belgium,Jobs,2.1
+France,Jobs,2.9
+Ireland,Jobs,1.0
+Sweden,Jobs,1.0
+Slovenia,Jobs,2.4
+OECD - Total,Jobs,1.4
+Colombia,Jobs,1.1
+Lithuania,Jobs,2.5
+Costa Rica,Jobs,2.6
+Netherlands,Jobs,58828.0
+Poland,Jobs,32527.0
+Portugal,Jobs,28410.0
+Sweden,Jobs,47020.0
+United States,Jobs,69392.0
+Chile,Jobs,26729.0
+OECD - Total,Jobs,49165.0
+Czechia,Jobs,29885.0
+Belgium,Community,90.0
+Hungary,Community,94.0
+Japan,Community,89.0
+Poland,Community,94.0
+Belgium,Community,92.0
+Finland,Community,94.0
+Japan,Community,84.0
+Slovak Republic,Community,94.0
+Switzerland,Community,93.0
+Russia,Community,88.0
+Austria,Community,93.0
+Mexico,Community,76.0
+Norway,Community,96.0
+Portugal,Community,86.0
+Estonia,Community,97.0
+Luxembourg,Community,92.0
+Netherlands,Community,97.0
+Slovak Republic,Community,97.0
+Chile,Community,94.0
+OECD - Total,Community,94.0
+Canada,Community,93.0
+Denmark,Community,95.0
+France,Community,95.0
+Ireland,Community,97.0
+Spain,Community,93.0
+Türkiye,Community,84.0
+Brazil,Community,86.0
+Latvia,Community,91.0
+Russia,Community,89.0
+Costa Rica,Community,82.0
+Austria,Housing,1.6
+Belgium,Housing,2.1
+Czechia,Housing,1.5
+Finland,Housing,1.9
+Hungary,Housing,1.4
+Italy,Housing,1.4
+New Zealand,Housing,2.4
+United Kingdom,Housing,2.0
+Colombia,Housing,1.0
+France,Health,67.0
+Korea,Health,34.0
+Luxembourg,Health,72.0
+Poland,Health,60.0
+Sweden,Health,76.0
+Switzerland,Health,81.0
+Estonia,Health,57.0
+Latvia,Health,47.0
+Australia,Health,85.0
+Hungary,Health,62.0
+Iceland,Health,81.0
+Netherlands,Health,77.0
+Norway,Health,76.0
+Poland,Health,63.0
+Portugal,Health,55.0
+Switzerland,Health,83.0
+United Kingdom,Health,74.0
+United States,Health,88.0
+Australia,Health,86.0
+Czechia,Health,61.0
+Ireland,Health,84.0
+Mexico,Health,64.0
+Spain,Health,73.0
+United Kingdom,Health,72.0
+Estonia,Health,54.0
+Czechia,Health,84.0
+Finland,Health,82.0
+France,Health,72.0
+New Zealand,Health,92.0
+Spain,Health,84.0
+United Kingdom,Health,84.0
+Chile,Health,72.0
+Canada,Health,81.0
+Japan,Health,29.0
+Slovak Republic,Health,57.0
+Türkiye,Health,64.0
+Slovenia,Health,49.0
+Lithuania,Health,26.0
+Costa Rica,Health,70.0
+Czechia,Civic Engagement,1.6
+Ireland,Civic Engagement,1.3
+Japan,Civic Engagement,1.4
+Luxembourg,Civic Engagement,1.7
+Türkiye,Civic Engagement,1.5
+United States,Civic Engagement,3.1
+Lithuania,Civic Engagement,2.4
+Australia,Education,499.0
+Austria,Education,491.0
+Czechia,Education,495.0
+Finland,Education,516.0
+Luxembourg,Education,477.0
+New Zealand,Education,503.0
+Germany,Education,497.0
+Luxembourg,Education,472.0
+New Zealand,Education,500.0
+Chile,Education,436.0
+France,Education,497.0
+Italy,Education,478.0
+Mexico,Education,415.0
+New Zealand,Education,506.0
+Norway,Education,508.0
+Sweden,Education,510.0
+Israel,Education,477.0
+Denmark,Education,540.0
+Finland,Education,562.0
+Korea,Education,552.0
+Mexico,Education,464.0
+Netherlands,Education,536.0
+Norway,Education,532.0
+Poland,Education,560.0
+Portugal,Education,543.0
+Türkiye,Education,513.0
+United States,Education,558.0
+Slovenia,Education,541.0
+Australia,Education,460.0
+Netherlands,Education,448.0
+Portugal,Education,448.0
+Sweden,Education,460.0
+Estonia,Education,497.0
+Slovenia,Education,462.0
+Lithuania,Education,472.0
+Colombia,Education,373.0
+Costa Rica,Education,415.0
+Finland,Work-Life Balance,15.17
+Norway,Work-Life Balance,15.67
+Poland,Work-Life Balance,14.68
+Greece,Work-Life Balance,15.4
+Ireland,Work-Life Balance,14.6
+Netherlands,Work-Life Balance,15.4
+Spain,Work-Life Balance,16.1
+OECD - Total,Work-Life Balance,15.2
+Canada,Work-Life Balance,14.47
+Greece,Work-Life Balance,14.78
+Japan,Work-Life Balance,14.0
+Norway,Work-Life Balance,16.39
+United States,Work-Life Balance,14.29
+Estonia,Work-Life Balance,14.55
+Australia,Civic Engagement,92.0
+Czechia,Civic Engagement,62.0
+Hungary,Civic Engagement,70.0
+Iceland,Civic Engagement,81.0
+Mexico,Civic Engagement,63.0
+Poland,Civic Engagement,68.0
+Switzerland,Civic Engagement,45.0
+Brazil,Civic Engagement,80.0
+Belgium,Enviroment,79.0
+Hungary,Enviroment,81.0
+United Kingdom,Enviroment,82.0
+Czechia,Enviroment,93.0
+Denmark,Enviroment,93.0
+France,Enviroment,78.0
+Germany,Enviroment,90.0
+Portugal,Enviroment,91.0
+Switzerland,Enviroment,96.0
+United States,Enviroment,90.0
+Brazil,Enviroment,70.0
+Chile,Enviroment,64.0
+South Africa,Enviroment,71.0
+France,Enviroment,79.0
+Greece,Enviroment,66.0
+Iceland,Enviroment,96.0
+Japan,Enviroment,85.0
+Mexico,Enviroment,72.0
+Switzerland,Enviroment,95.0
+United Kingdom,Enviroment,84.0
+Estonia,Enviroment,86.0
+Costa Rica,Enviroment,85.0
+France,Education,16.0
+Slovak Republic,Education,15.0
+Sweden,Education,19.0
+Switzerland,Education,18.0
+Türkiye,Education,19.0
+Israel,Education,15.0
+Slovenia,Education,18.0
+Austria,Education,17.0
+France,Education,17.0
+Germany,Education,18.0
+Italy,Education,17.0
+Netherlands,Education,19.0
+Portugal,Education,17.0
+Slovak Republic,Education,16.0
+Slovenia,Education,19.0
+OECD - Total,Education,18.0
+Colombia,Education,14.0
+Czechia,Enviroment,17.0
+France,Enviroment,11.4
+Italy,Enviroment,15.9
+Japan,Enviroment,13.7
+Netherlands,Enviroment,12.2
+United Kingdom,Enviroment,10.1
+Chile,Enviroment,23.4
+Estonia,Enviroment,5.9
+Russia,Enviroment,11.8
+Colombia,Enviroment,22.6
+Greece,Housing,0.4
+Iceland,Housing,0.0
+Japan,Housing,6.4
+Mexico,Housing,25.9
+Netherlands,Housing,0.1
+Poland,Housing,2.3
+Türkiye,Housing,4.9
+Estonia,Housing,5.7
+Colombia,Housing,12.3
+Czechia,Education,94.0
+Hungary,Education,86.0
+Korea,Education,89.0
+OECD - Total,Education,79.0
+Denmark,Education,80.0
+Germany,Education,87.0
+Mexico,Education,42.0
+Switzerland,Education,90.0
+Türkiye,Education,45.0
+Estonia,Education,87.0
+Poland,Education,94.0
+Slovak Republic,Education,92.0
+Slovenia,Education,91.0
+Costa Rica,Education,44.0
+Canada,Work-Life Balance,3.3
+Denmark,Work-Life Balance,1.1
+France,Work-Life Balance,7.7
+Germany,Work-Life Balance,3.9
+Luxembourg,Work-Life Balance,2.8
+Netherlands,Work-Life Balance,0.3
+Australia,Work-Life Balance,18.5
+Greece,Work-Life Balance,6.1
+Iceland,Work-Life Balance,17.9
+Slovak Republic,Work-Life Balance,6.1
+Slovenia,Work-Life Balance,7.9
+Germany,Work-Life Balance,1.8
+Greece,Work-Life Balance,2.5
+Hungary,Work-Life Balance,0.9
+Netherlands,Work-Life Balance,0.1
+Türkiye,Work-Life Balance,20.1
+Latvia,Work-Life Balance,1.0
+Russia,Work-Life Balance,0.1
+Colombia,Work-Life Balance,28.2
+Lithuania,Work-Life Balance,1.1
+Colombia,Work-Life Balance,17.1
+Denmark,Jobs,74.0
+Iceland,Jobs,78.0
+Ireland,Jobs,68.0
+Poland,Jobs,69.0
+Slovak Republic,Jobs,68.0
+Sweden,Jobs,75.0
+Türkiye,Jobs,48.0
+Israel,Jobs,67.0
+Latvia,Jobs,72.0
+OECD - Total,Jobs,66.0
+Italy,Jobs,67.0
+Norway,Jobs,77.0
+Poland,Jobs,76.0
+Spain,Jobs,67.0
+Brazil,Jobs,67.0
+Chile,Jobs,65.0
+Estonia,Jobs,76.0
+Russia,Jobs,75.0
+Australia,Jobs,69.0
+Hungary,Jobs,62.0
+Chile,Jobs,47.0
+Latvia,Jobs,70.0
+Slovenia,Jobs,68.0
+Canada,Safety,78.0
+Luxembourg,Safety,87.0
+Poland,Safety,71.0
+Spain,Safety,80.0
+Sweden,Safety,79.0
+Australia,Safety,81.0
+Czechia,Safety,88.0
+Denmark,Safety,94.0
+Germany,Safety,83.0
+New Zealand,Safety,80.0
+Poland,Safety,80.0
+Switzerland,Safety,91.0
+South Africa,Safety,46.0
+OECD - Total,Safety,82.0
+Austria,Safety,82.0
+Czechia,Safety,67.0
+Hungary,Safety,65.0
+Iceland,Safety,78.0
+Japan,Safety,69.0
+Luxembourg,Safety,84.0
+Slovenia,Safety,85.0
+OECD - Total,Safety,66.0
+Colombia,Safety,50.0
+Australia,Safety,0.9
+Canada,Safety,1.2
+Czechia,Safety,0.7
+Finland,Safety,1.2
+Poland,Safety,0.5
+Portugal,Safety,0.7
+Brazil,Safety,19.0
+Slovenia,Safety,0.4
+Belgium,Safety,1.4
+Iceland,Safety,0.5
+Luxembourg,Safety,0.3
+Poland,Safety,0.8
+Sweden,Safety,1.5
+Brazil,Safety,35.5
+Chile,Safety,4.2
+Australia,Safety,0.6
+Norway,Safety,0.5
+Switzerland,Safety,0.3
+Estonia,Safety,0.6
+Lithuania,Safety,2.5
+Colombia,Safety,43.0
+Costa Rica,Safety,1.8
+Australia,Income,37433.0
+Luxembourg,Income,44773.0
+Mexico,Income,16269.0
+Netherlands,Income,34984.0
+Slovak Republic,Income,21149.0
+Australia,Income,528768.0
+Canada,Income,478240.0
+Denmark,Income,149864.0
+France,Income,298639.0
+Norway,Income,268358.0
+Poland,Income,233221.0
+Slovak Republic,Income,171425.0
+Spain,Income,366534.0
+United Kingdom,Income,524422.0
+Slovenia,Income,233286.0
+Austria,Housing,20.8
+Finland,Housing,23.1
+Germany,Housing,20.0
+Norway,Housing,17.7
+Sweden,Housing,20.1
+Türkiye,Housing,18.9
+United States,Housing,18.3
+Chile,Housing,18.4
+Estonia,Housing,17.0
+Slovenia,Housing,18.2
+Canada,Jobs,3.8
+Denmark,Jobs,4.5
+Germany,Jobs,1.4
+Ireland,Jobs,2.6
+Italy,Jobs,8.6
+Korea,Jobs,2.9
+Luxembourg,Jobs,2.2
+Slovak Republic,Jobs,8.8
+United Kingdom,Jobs,3.3
+Chile,Jobs,7.0
+Czechia,Health,79.3
+Finland,Health,82.1
+France,Health,82.9
+Italy,Health,83.6
+Netherlands,Health,82.2
+Norway,Health,83.0
+Israel,Health,82.9
+Slovenia,Health,81.6
+Austria,Health,79.7
+Germany,Health,79.0
+Iceland,Health,81.7
+Ireland,Health,80.8
+Luxembourg,Health,80.2
+Switzerland,Health,82.1
+Türkiye,Health,75.9
+Latvia,Health,70.9
+Slovenia,Health,78.7
+Hungary,Health,79.7
+Italy,Health,85.7
+Luxembourg,Health,85.2
+Netherlands,Health,83.7
+Norway,Health,84.7
+Portugal,Health,84.8
+Israel,Health,84.8
+Colombia,Health,73.5
+Costa Rica,Health,83.0
+Iceland,Life Satisfaction,7.6
+Mexico,Life Satisfaction,6.0
+Portugal,Life Satisfaction,5.8
+Türkiye,Life Satisfaction,4.9
+Brazil,Life Satisfaction,6.1
+Belgium,Life Satisfaction,6.9
+Japan,Life Satisfaction,5.9
+Mexico,Life Satisfaction,6.3
+Netherlands,Life Satisfaction,7.6
+New Zealand,Life Satisfaction,7.1
+United States,Life Satisfaction,7.0
+Brazil,Life Satisfaction,6.2
+Latvia,Life Satisfaction,6.3
+Australia,Life Satisfaction,7.2
+Finland,Life Satisfaction,8.1
+Ireland,Life Satisfaction,7.2
+Japan,Life Satisfaction,6.3
+Korea,Life Satisfaction,6.2
+Sweden,Life Satisfaction,7.3
+United States,Life Satisfaction,7.1
+Slovenia,Life Satisfaction,6.4
+Canada,Life Satisfaction,7.3
+Greece,Life Satisfaction,6.5
+Iceland,Life Satisfaction,7.8
+Luxembourg,Life Satisfaction,7.8
+Mexico,Life Satisfaction,7.0
+Netherlands,Life Satisfaction,7.8
+Slovak Republic,Life Satisfaction,6.9
+Switzerland,Life Satisfaction,7.6
+Israel,Life Satisfaction,7.5
+Germany,Life Satisfaction,7.2
+Hungary,Life Satisfaction,6.0
+Japan,Life Satisfaction,6.1
+Korea,Life Satisfaction,5.5
+Mexico,Life Satisfaction,6.2
+Portugal,Life Satisfaction,6.0
+United Kingdom,Life Satisfaction,6.7
+United States,Life Satisfaction,6.9
+Brazil,Life Satisfaction,6.4
+South Africa,Life Satisfaction,4.9
+Lithuania,Life Satisfaction,6.4
+Lithuania,Life Satisfaction,7.2
+Costa Rica,Life Satisfaction,6.3
+Finland,Jobs,1.2
+Ireland,Jobs,1.2
+United Kingdom,Jobs,0.9
+Slovenia,Jobs,1.9
+Australia,Jobs,1.0
+Denmark,Jobs,0.7
+Germany,Jobs,1.4
+Greece,Jobs,8.8
+Hungary,Jobs,1.2
+Türkiye,Jobs,2.5
+Estonia,Jobs,1.3
+Latvia,Jobs,2.7
+Slovenia,Jobs,1.5
+Mexico,Jobs,0.1
+New Zealand,Jobs,0.4
+Norway,Jobs,0.8
+Türkiye,Jobs,4.9
+United Kingdom,Jobs,0.7
+United States,Jobs,0.4
+Lithuania,Jobs,2.4
+Belgium,Jobs,54327.0
+Iceland,Jobs,67488.0
+Slovak Republic,Jobs,23619.0
+Estonia,Jobs,30720.0
+Slovenia,Jobs,41445.0
+Italy,Community,89.0
+Korea,Community,74.0
+Portugal,Community,88.0
+Sweden,Community,94.0
+Belgium,Community,87.0
+Greece,Community,79.0
+United States,Community,94.0
+Latvia,Community,94.0
+OECD - Total,Community,92.0
+Belgium,Community,94.0
+Germany,Community,91.0
+Greece,Community,86.0
+Iceland,Community,99.0
+Ireland,Community,96.0
+Mexico,Community,86.0
+Poland,Community,98.0
+United States,Community,96.0
+Czechia,Community,96.0
+Finland,Community,97.0
+Germany,Community,90.0
+Italy,Community,91.0
+Mexico,Community,81.0
+Sweden,Community,93.0
+Estonia,Community,93.0
+Australia,Community,96.0
+Colombia,Community,76.0
+Costa Rica,Community,90.0
+Canada,Housing,2.6
+France,Housing,1.8
+Germany,Housing,1.8
+Luxembourg,Housing,2.0
+Netherlands,Housing,2.0
+Norway,Housing,2.1
+Slovak Republic,Housing,1.1
+Türkiye,Housing,1.0
+Chile,Housing,1.9
+Latvia,Housing,1.2
+Greece,Health,79.0
+Netherlands,Health,75.0
+New Zealand,Health,86.0
+Norway,Health,75.0
+Türkiye,Health,67.0
+OECD - Total,Health,68.0
+Mexico,Health,67.0
+New Zealand,Health,87.0
+Sweden,Health,79.0
+Belgium,Health,72.0
+Denmark,Health,67.0
+Finland,Health,68.0
+France,Health,65.0
+Germany,Health,65.0
+Greece,Health,77.0
+Italy,Health,70.0
+Japan,Health,35.0
+Korea,Health,30.0
+Sweden,Health,73.0
+Switzerland,Health,79.0
+Türkiye,Health,62.0
+United States,Health,87.0
+Latvia,Health,43.0
+Russia,Health,38.0
+OECD - Total,Health,66.0
+Austria,Health,83.0
+Belgium,Health,87.0
+Canada,Health,93.0
+Korea,Health,40.0
+Luxembourg,Health,76.0
+Latvia,Health,69.0
+Germany,Health,49.0
+Iceland,Health,66.0
+Luxembourg,Health,65.0
+Sweden,Health,65.0
+United Kingdom,Health,62.0
+United States,Health,71.0
+Estonia,Health,33.0
+Lithuania,Health,52.0
+Austria,Civic Engagement,1.3
+France,Civic Engagement,2.1
+Hungary,Civic Engagement,1.2
+Netherlands,Civic Engagement,2.6
+Norway,Civic Engagement,2.2
+Sweden,Civic Engagement,2.0
+Switzerland,Civic Engagement,2.3
+OECD - Total,Civic Engagement,2.1
+Canada,Education,517.0
+Denmark,Education,501.0
+France,Education,494.0
+Iceland,Education,481.0
+Poland,Education,513.0
+United States,Education,495.0
+Estonia,Education,526.0
+Russia,Education,481.0
+Slovenia,Education,504.0
+OECD - Total,Education,488.0
+Belgium,Education,499.0
+Canada,Education,512.0
+Hungary,Education,477.0
+Italy,Education,476.0
+Mexico,Education,418.0
+Portugal,Education,490.0
+Switzerland,Education,494.0
+Slovenia,Education,495.0
+Australia,Education,503.0
+Canada,Education,521.0
+Luxembourg,Education,481.0
+Slovak Republic,Education,475.0
+United Kingdom,Education,504.0
+Brazil,Education,403.0
+Czechia,Education,544.0
+Greece,Education,502.0
+Japan,Education,537.0
+Luxembourg,Education,537.0
+New Zealand,Education,558.0
+United Kingdom,Education,550.0
+Latvia,Education,512.0
+Belgium,Education,440.0
+Ireland,Education,482.0
+Slovak Republic,Education,404.0
+Türkiye,Education,437.0
+Brazil,Education,373.0
+Lithuania,Education,480.0
+Colombia,Education,409.0
+Lithuania,Education,488.0
+Colombia,Education,459.0
+Costa Rica,Education,417.0
+Austria,Work-Life Balance,14.51
+Belgium,Work-Life Balance,15.52
+Japan,Work-Life Balance,14.1
+Australia,Work-Life Balance,14.8
+New Zealand,Work-Life Balance,14.6
+Poland,Work-Life Balance,14.9
+Finland,Work-Life Balance,15.05
+France,Work-Life Balance,15.92
+Hungary,Work-Life Balance,14.55
+Korea,Work-Life Balance,14.47
+Spain,Work-Life Balance,15.26
+Türkiye,Work-Life Balance,14.07
+Denmark,Civic Engagement,85.0
+France,Civic Engagement,75.0
+New Zealand,Civic Engagement,82.0
+Slovak Republic,Civic Engagement,66.0
+Lithuania,Civic Engagement,57.0
+Costa Rica,Civic Engagement,66.0
+Germany,Enviroment,91.0
+Greece,Enviroment,67.0
+Ireland,Enviroment,80.0
+Italy,Enviroment,77.0
+Slovak Republic,Enviroment,81.0
+Chile,Enviroment,62.0
+Iceland,Enviroment,98.0
+Israel,Enviroment,74.0
+Slovenia,Enviroment,95.0
+OECD - Total,Enviroment,85.0
+Australia,Enviroment,91.0
+Austria,Enviroment,92.0
+Finland,Enviroment,97.0
+Luxembourg,Enviroment,85.0
+Chile,Enviroment,60.0
+Colombia,Enviroment,83.0
+Lithuania,Enviroment,81.0
+Hungary,Education,16.0
+Mexico,Education,15.0
+Poland,Education,17.0
+Latvia,Education,18.0
+OECD - Total,Education,17.0
+Czechia,Education,18.0
+Denmark,Education,20.0
+Luxembourg,Education,15.0
+Mexico,Education,16.0
+Sweden,Education,20.0
+Türkiye,Education,18.0
+United Kingdom,Education,17.0
+Brazil,Education,16.0
+Estonia,Education,18.0
+Lithuania,Education,19.0

@@ -1,0 +1,8 @@
+﻿method,reference,spearman_rank_corr,kendall_rank_corr,top5_overlap,top10_overlap
+equal_weight,joint_BR,1.0,1.0,1.0,1.0
+nominal_weight,joint_BR,1.0,1.0,1.0,1.0
+limited_BoD,joint_BR,0.9935540069686414,0.9439024390243902,1.0,1.0
+RR,joint_BR,0.9891986062717774,0.924390243902439,0.8,1.0
+joint_BR,joint_BR,1.0,1.0,1.0,1.0
+free_BoD,joint_BR,0.5522071600336472,0.4445577049512768,1.0,0.8
+pairwise_upper,joint_BR,0.9931617240136343,0.9408177468027525,1.0,1.0

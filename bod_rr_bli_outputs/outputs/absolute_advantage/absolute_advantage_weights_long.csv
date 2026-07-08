@@ -1,0 +1,411 @@
+﻿candidate_id,criterion_id,theta_absolute
+Australia,Housing,0.1
+Australia,Income,0.1
+Australia,Jobs,0.15000000000000005
+Australia,Community,0.1
+Australia,Education,0.1
+Australia,Governance,0.1
+Australia,Health,0.2
+Australia,Life satisfaction,0.1
+Australia,Safety,0.0
+Australia,Work-life balance,0.050000000000000044
+Austria,Housing,-0.0
+Austria,Income,0.1
+Austria,Jobs,0.1
+Austria,Community,0.1
+Austria,Education,0.1
+Austria,Governance,0.050000000000000024
+Austria,Health,0.1
+Austria,Life satisfaction,0.15000000000000002
+Austria,Safety,0.2
+Austria,Work-life balance,0.1
+Belgium,Housing,0.050000000000000024
+Belgium,Income,0.1
+Belgium,Jobs,0.15000000000000002
+Belgium,Community,0.1
+Belgium,Education,0.1
+Belgium,Governance,0.1
+Belgium,Health,0.2
+Belgium,Life satisfaction,0.1
+Belgium,Safety,0.0
+Belgium,Work-life balance,0.1
+Brazil,Housing,0.1
+Brazil,Income,0.1
+Brazil,Jobs,0.0
+Brazil,Community,0.1
+Brazil,Education,0.15
+Brazil,Governance,0.1
+Brazil,Health,0.2
+Brazil,Life satisfaction,0.1
+Brazil,Safety,0.1
+Brazil,Work-life balance,0.050000000000000044
+Canada,Housing,0.050000000000000024
+Canada,Income,0.1
+Canada,Jobs,0.1
+Canada,Community,0.15000000000000002
+Canada,Education,0.1
+Canada,Governance,0.0
+Canada,Health,0.2
+Canada,Life satisfaction,0.1
+Canada,Safety,0.1
+Canada,Work-life balance,0.1
+Chile,Housing,0.1
+Chile,Income,0.1
+Chile,Jobs,0.1
+Chile,Community,0.2
+Chile,Education,0.15000000000000002
+Chile,Governance,0.05000000000000002
+Chile,Health,0.1
+Chile,Life satisfaction,0.1
+Chile,Safety,0.0
+Chile,Work-life balance,0.1
+Colombia,Housing,0.1
+Colombia,Income,0.1
+Colombia,Jobs,0.0
+Colombia,Community,0.1
+Colombia,Education,0.1
+Colombia,Governance,0.050000000000000044
+Colombia,Health,0.15000000000000005
+Colombia,Life satisfaction,0.1
+Colombia,Safety,0.1
+Colombia,Work-life balance,0.2
+Costa Rica,Housing,0.1
+Costa Rica,Income,0.05000000000000006
+Costa Rica,Jobs,-0.0
+Costa Rica,Community,0.1
+Costa Rica,Education,0.1
+Costa Rica,Governance,0.1
+Costa Rica,Health,0.15000000000000008
+Costa Rica,Life satisfaction,0.1
+Costa Rica,Safety,0.1
+Costa Rica,Work-life balance,0.2
+Czechia,Housing,0.1
+Czechia,Income,0.0
+Czechia,Jobs,0.1
+Czechia,Community,0.2
+Czechia,Education,0.1
+Czechia,Governance,0.1
+Czechia,Health,0.1
+Czechia,Life satisfaction,0.15000000000000008
+Czechia,Safety,0.1
+Czechia,Work-life balance,0.05000000000000007
+Denmark,Housing,0.1
+Denmark,Income,0.050000000000000044
+Denmark,Jobs,0.1
+Denmark,Community,0.15000000000000005
+Denmark,Education,0.1
+Denmark,Governance,0.1
+Denmark,Health,0.1
+Denmark,Life satisfaction,0.2
+Denmark,Safety,0.1
+Denmark,Work-life balance,0.0
+Estonia,Housing,0.1
+Estonia,Income,0.0
+Estonia,Jobs,0.1
+Estonia,Community,0.2
+Estonia,Education,0.15000000000000008
+Estonia,Governance,0.05000000000000007
+Estonia,Health,0.1
+Estonia,Life satisfaction,0.1
+Estonia,Safety,0.1
+Estonia,Work-life balance,0.1
+Finland,Housing,0.1
+Finland,Income,0.0
+Finland,Jobs,0.1
+Finland,Community,0.15
+Finland,Education,0.1
+Finland,Governance,0.050000000000000044
+Finland,Health,0.1
+Finland,Life satisfaction,0.2
+Finland,Safety,0.1
+Finland,Work-life balance,0.1
+France,Housing,-0.0
+France,Income,0.050000000000000086
+France,Jobs,0.15000000000000008
+France,Community,0.2
+France,Education,0.1
+France,Governance,0.1
+France,Health,0.1
+France,Life satisfaction,0.1
+France,Safety,0.1
+France,Work-life balance,0.1
+Germany,Housing,-0.0
+Germany,Income,0.050000000000000024
+Germany,Jobs,0.1
+Germany,Community,0.1
+Germany,Education,0.15000000000000002
+Germany,Governance,0.1
+Germany,Health,0.1
+Germany,Life satisfaction,0.2
+Germany,Safety,0.1
+Germany,Work-life balance,0.1
+Greece,Housing,0.1
+Greece,Income,0.1
+Greece,Jobs,0.1
+Greece,Community,0.0
+Greece,Education,0.15000000000000002
+Greece,Governance,0.05000000000000002
+Greece,Health,0.2
+Greece,Life satisfaction,0.1
+Greece,Safety,0.1
+Greece,Work-life balance,0.1
+Hungary,Housing,0.1
+Hungary,Income,0.0
+Hungary,Jobs,0.1
+Hungary,Community,0.2
+Hungary,Education,0.15000000000000008
+Hungary,Governance,0.05000000000000007
+Hungary,Health,0.1
+Hungary,Life satisfaction,0.1
+Hungary,Safety,0.1
+Hungary,Work-life balance,0.1
+Iceland,Housing,-0.0
+Iceland,Income,0.050000000000000086
+Iceland,Jobs,0.1
+Iceland,Community,0.2
+Iceland,Education,0.1
+Iceland,Governance,0.1
+Iceland,Health,0.1
+Iceland,Life satisfaction,0.15000000000000008
+Iceland,Safety,0.1
+Iceland,Work-life balance,0.1
+Ireland,Housing,0.050000000000000086
+Ireland,Income,0.1
+Ireland,Jobs,0.1
+Ireland,Community,0.15000000000000008
+Ireland,Education,0.1
+Ireland,Governance,0.0
+Ireland,Health,0.2
+Ireland,Life satisfaction,0.1
+Ireland,Safety,0.1
+Ireland,Work-life balance,0.1
+Israel,Housing,-0.0
+Israel,Income,0.1
+Israel,Jobs,0.1
+Israel,Community,0.2
+Israel,Education,0.1
+Israel,Governance,0.050000000000000086
+Israel,Health,0.15000000000000008
+Israel,Life satisfaction,0.1
+Israel,Safety,0.1
+Israel,Work-life balance,0.1
+Italy,Housing,-0.0
+Italy,Income,0.050000000000000024
+Italy,Jobs,0.1
+Italy,Community,0.1
+Italy,Education,0.15000000000000002
+Italy,Governance,0.1
+Italy,Health,0.2
+Italy,Life satisfaction,0.1
+Italy,Safety,0.1
+Italy,Work-life balance,0.1
+Japan,Housing,0.1
+Japan,Income,0.1
+Japan,Jobs,0.1
+Japan,Community,0.1
+Japan,Education,0.2
+Japan,Governance,0.05000000000000002
+Japan,Health,0.0
+Japan,Life satisfaction,0.1
+Japan,Safety,0.15000000000000002
+Japan,Work-life balance,0.1
+Korea,Housing,0.1
+Korea,Income,0.1
+Korea,Jobs,0.2
+Korea,Community,0.05000000000000007
+Korea,Education,0.15000000000000008
+Korea,Governance,0.1
+Korea,Health,0.0
+Korea,Life satisfaction,0.1
+Korea,Safety,0.1
+Korea,Work-life balance,0.1
+Latvia,Housing,0.1
+Latvia,Income,0.05000000000000007
+Latvia,Jobs,0.1
+Latvia,Community,0.2
+Latvia,Education,0.15000000000000008
+Latvia,Governance,0.1
+Latvia,Health,0.1
+Latvia,Life satisfaction,0.1
+Latvia,Safety,0.1
+Latvia,Work-life balance,0.0
+Lithuania,Housing,0.1
+Lithuania,Income,0.1
+Lithuania,Jobs,0.2
+Lithuania,Community,0.15000000000000008
+Lithuania,Education,0.1
+Lithuania,Governance,0.05000000000000007
+Lithuania,Health,0.1
+Lithuania,Life satisfaction,0.1
+Lithuania,Safety,0.1
+Lithuania,Work-life balance,0.0
+Luxembourg,Housing,0.050000000000000086
+Luxembourg,Income,0.2
+Luxembourg,Jobs,0.15000000000000008
+Luxembourg,Community,0.1
+Luxembourg,Education,0.1
+Luxembourg,Governance,0.1
+Luxembourg,Health,0.1
+Luxembourg,Life satisfaction,0.1
+Luxembourg,Safety,0.1
+Luxembourg,Work-life balance,0.0
+Mexico,Housing,0.15000000000000005
+Mexico,Income,0.0
+Mexico,Jobs,0.1
+Mexico,Community,0.050000000000000044
+Mexico,Education,0.1
+Mexico,Governance,0.1
+Mexico,Health,0.1
+Mexico,Life satisfaction,0.1
+Mexico,Safety,0.1
+Mexico,Work-life balance,0.2
+Netherlands,Housing,-0.0
+Netherlands,Income,0.050000000000000086
+Netherlands,Jobs,0.2
+Netherlands,Community,0.1
+Netherlands,Education,0.15000000000000008
+Netherlands,Governance,0.1
+Netherlands,Health,0.1
+Netherlands,Life satisfaction,0.1
+Netherlands,Safety,0.1
+Netherlands,Work-life balance,0.1
+New Zealand,Housing,0.1
+New Zealand,Income,0.1
+New Zealand,Jobs,0.1
+New Zealand,Community,0.15
+New Zealand,Education,0.1
+New Zealand,Governance,0.050000000000000044
+New Zealand,Health,0.2
+New Zealand,Life satisfaction,0.1
+New Zealand,Safety,0.0
+New Zealand,Work-life balance,0.1
+Norway,Housing,-0.0
+Norway,Income,0.050000000000000024
+Norway,Jobs,0.1
+Norway,Community,0.2
+Norway,Education,0.1
+Norway,Governance,0.1
+Norway,Health,0.15000000000000002
+Norway,Life satisfaction,0.1
+Norway,Safety,0.1
+Norway,Work-life balance,0.1
+Poland,Housing,0.1
+Poland,Income,0.0
+Poland,Jobs,0.1
+Poland,Community,0.2
+Poland,Education,0.15
+Poland,Governance,0.050000000000000044
+Poland,Health,0.1
+Poland,Life satisfaction,0.1
+Poland,Safety,0.1
+Poland,Work-life balance,0.1
+Portugal,Housing,0.1
+Portugal,Income,0.1
+Portugal,Jobs,0.1
+Portugal,Community,0.15
+Portugal,Education,0.2
+Portugal,Governance,0.0
+Portugal,Health,0.1
+Portugal,Life satisfaction,0.1
+Portugal,Safety,0.1
+Portugal,Work-life balance,0.050000000000000044
+Russia,Housing,0.1
+Russia,Income,0.1
+Russia,Jobs,0.05000000000000002
+Russia,Community,0.1
+Russia,Education,0.15000000000000002
+Russia,Governance,0.2
+Russia,Health,0.1
+Russia,Life satisfaction,0.1
+Russia,Safety,0.1
+Russia,Work-life balance,0.0
+Slovak Republic,Housing,0.1
+Slovak Republic,Income,0.05000000000000007
+Slovak Republic,Jobs,0.1
+Slovak Republic,Community,0.2
+Slovak Republic,Education,0.15000000000000008
+Slovak Republic,Governance,0.1
+Slovak Republic,Health,0.1
+Slovak Republic,Life satisfaction,0.1
+Slovak Republic,Safety,0.1
+Slovak Republic,Work-life balance,0.0
+Slovenia,Housing,0.1
+Slovenia,Income,0.1
+Slovenia,Jobs,0.1
+Slovenia,Community,0.2
+Slovenia,Education,0.15000000000000002
+Slovenia,Governance,-0.0
+Slovenia,Health,0.1
+Slovenia,Life satisfaction,0.1
+Slovenia,Safety,0.1
+Slovenia,Work-life balance,0.05000000000000002
+South Africa,Housing,0.2
+South Africa,Income,0.0
+South Africa,Jobs,0.1
+South Africa,Community,0.1
+South Africa,Education,0.050000000000000086
+South Africa,Governance,0.15000000000000008
+South Africa,Health,0.1
+South Africa,Life satisfaction,0.1
+South Africa,Safety,0.1
+South Africa,Work-life balance,0.1
+Spain,Housing,0.050000000000000086
+Spain,Income,0.1
+Spain,Jobs,0.1
+Spain,Community,0.2
+Spain,Education,0.0
+Spain,Governance,0.1
+Spain,Health,0.15000000000000008
+Spain,Life satisfaction,0.1
+Spain,Safety,0.1
+Spain,Work-life balance,0.1
+Sweden,Housing,0.1
+Sweden,Income,0.05000000000000002
+Sweden,Jobs,0.2
+Sweden,Community,0.1
+Sweden,Education,0.1
+Sweden,Governance,0.1
+Sweden,Health,0.15000000000000002
+Sweden,Life satisfaction,0.1
+Sweden,Safety,0.1
+Sweden,Work-life balance,0.0
+Switzerland,Housing,0.1
+Switzerland,Income,0.1
+Switzerland,Jobs,0.2
+Switzerland,Community,0.1
+Switzerland,Education,0.1
+Switzerland,Governance,-0.0
+Switzerland,Health,0.15000000000000008
+Switzerland,Life satisfaction,0.1
+Switzerland,Safety,0.1
+Switzerland,Work-life balance,0.05000000000000007
+Türkiye,Housing,0.1
+Türkiye,Income,0.1
+Türkiye,Jobs,0.05000000000000006
+Türkiye,Community,0.1
+Türkiye,Education,0.1
+Türkiye,Governance,0.1
+Türkiye,Health,0.15000000000000008
+Türkiye,Life satisfaction,0.0
+Türkiye,Safety,0.1
+Türkiye,Work-life balance,0.2
+United Kingdom,Housing,0.05000000000000002
+United Kingdom,Income,0.1
+United Kingdom,Jobs,0.1
+United Kingdom,Community,0.15000000000000002
+United Kingdom,Education,0.1
+United Kingdom,Governance,0.0
+United Kingdom,Health,0.2
+United Kingdom,Life satisfaction,0.1
+United Kingdom,Safety,0.1
+United Kingdom,Work-life balance,0.1
+United States,Housing,-0.0
+United States,Income,0.1
+United States,Jobs,0.2
+United States,Community,0.1
+United States,Education,0.1
+United States,Governance,0.05000000000000002
+United States,Health,0.15000000000000002
+United States,Life satisfaction,0.1
+United States,Safety,0.1
+United States,Work-life balance,0.1

@@ -1,0 +1,411 @@
+﻿candidate_id,criterion_id,x_value
+Australia,Housing,0.7100236641221374
+Austria,Housing,0.2647310432569975
+Belgium,Housing,0.25964198473282446
+Brazil,Housing,0.2252908396946565
+Canada,Housing,0.2965376590330789
+Chile,Housing,0.34742824427480906
+Colombia,Housing,0.22338244274809163
+Costa Rica,Housing,0.2303798982188295
+Czechia,Housing,0.2927208651399491
+Denmark,Housing,0.2965376590330789
+Estonia,Housing,0.27999821882951653
+Finland,Housing,0.2927208651399491
+France,Housing,0.26218651399491094
+Germany,Housing,0.24819160305343516
+Greece,Housing,0.267275572519084
+Hungary,Housing,0.28508727735368955
+Iceland,Housing,0.0001
+Ireland,Housing,0.2609142493638677
+Israel,Housing,0.015367175572519081
+Italy,Housing,0.2812704834605598
+Japan,Housing,0.35251730279898214
+Korea,Housing,0.2074791348600509
+Latvia,Housing,0.3919575063613232
+Lithuania,Housing,0.37287353689567426
+Luxembourg,Housing,0.25964198473282446
+Mexico,Housing,0.5395402035623409
+Netherlands,Housing,0.24564707379134865
+New Zealand,Housing,0.4924664122137404
+Norway,Housing,0.22147404580152674
+Poland,Housing,0.2825427480916031
+Portugal,Housing,0.25200839694656496
+Russia,Housing,0.3792348600508906
+Slovak Republic,Housing,0.3512450381679389
+Slovenia,Housing,0.22401857506361325
+South Africa,Housing,1.0001
+Spain,Housing,0.2736368956743002
+Sweden,Housing,0.24691933842239186
+Switzerland,Housing,0.26600330788804066
+Türkiye,Housing,0.28508727735368955
+United Kingdom,Housing,0.2965376590330789
+United States,Housing,0.2341966921119593
+Australia,Income,0.5661583153012791
+Austria,Income,0.3391632705407755
+Belgium,Income,0.47961479386596556
+Brazil,Income,0.2888627133304868
+Canada,Income,0.5108060259971734
+Chile,Income,0.2615584097951014
+Colombia,Income,0.2888627133304868
+Costa Rica,Income,0.014944007654619909
+Czechia,Income,0.03592494450814105
+Denmark,Income,0.17064584139304984
+Estonia,Income,0.20039278611002842
+Finland,Income,0.25321421242914255
+France,Income,0.32507810824194966
+Germany,Income,0.3356998755245493
+Greece,Income,0.15563021476150649
+Hungary,Income,0.15791295392444007
+Iceland,Income,0.2888627133304868
+Ireland,Income,0.39415474645363857
+Israel,Income,0.2888627133304868
+Italy,Income,0.3162252570407719
+Japan,Income,0.3153526882665346
+Korea,Income,0.3808191248672796
+Latvia,Income,0.08317185562501875
+Lithuania,Income,0.1968818340279077
+Luxembourg,Income,1.0001
+Mexico,Income,0.014431218422366708
+Netherlands,Income,0.2739739055413286
+New Zealand,Income,0.5527027672009255
+Norway,Income,0.29870254595718415
+Poland,Income,0.2463835703777375
+Portugal,Income,0.27045571651439787
+Russia,Income,0.021207066463067286
+Slovak Republic,Income,0.17988431836767607
+Slovenia,Income,0.2480790831618005
+South Africa,Income,0.0001
+Spain,Income,0.38780691200598805
+Sweden,Income,0.05053530223032301
+Switzerland,Income,0.0628732592821571
+Türkiye,Income,0.2888627133304868
+United Kingdom,Income,0.5571328112739193
+United States,Income,0.7413399367697794
+Australia,Jobs,0.796043910104074
+Austria,Jobs,0.6700895508372294
+Belgium,Jobs,0.6849099346981339
+Brazil,Jobs,0.0034457484653917397
+Canada,Jobs,0.6978525658419679
+Chile,Jobs,0.5401856096809226
+Colombia,Jobs,0.0006799489376084406
+Costa Rica,Jobs,0.0005371221090169582
+Czechia,Jobs,0.43137028981123826
+Denmark,Jobs,0.736945108985272
+Estonia,Jobs,0.38775367686666273
+Finland,Jobs,0.5831143134086307
+France,Jobs,0.657126935939647
+Germany,Jobs,0.6779748520122021
+Greece,Jobs,0.3433782213811043
+Hungary,Jobs,0.36675543255645143
+Iceland,Jobs,0.8511817872029083
+Ireland,Jobs,0.6238363426346006
+Israel,Jobs,0.6618908707971707
+Italy,Jobs,0.47616180344916004
+Japan,Jobs,0.48606600385416404
+Korea,Jobs,0.706135261663551
+Latvia,Jobs,0.3770794718239875
+Lithuania,Jobs,0.64211153944757
+Luxembourg,Jobs,0.8302416938157664
+Mexico,Jobs,0.27350775691305856
+Netherlands,Jobs,0.8484150274947648
+New Zealand,Jobs,0.7623082131907659
+Norway,Jobs,0.7035639586699968
+Poland,Jobs,0.46923356204829525
+Portugal,Jobs,0.3585426498673511
+Russia,Jobs,0.003019788453063024
+Slovak Republic,Jobs,0.398182135748379
+Slovenia,Jobs,0.522835930717226
+South Africa,Jobs,0.0005623268434742786
+Spain,Jobs,0.4783407527429953
+Sweden,Jobs,0.7916717288335443
+Switzerland,Jobs,0.9348701472244548
+Türkiye,Jobs,0.0001
+United Kingdom,Jobs,0.5947866259358159
+United States,Jobs,1.0001
+Australia,Community,0.7808017543859647
+Austria,Community,0.7457140350877195
+Belgium,Community,0.5632578947368423
+Brazil,Community,0.2764157894736842
+Canada,Community,0.7369421052631578
+Chile,Community,0.6053631578947368
+Colombia,Community,0.17115263157894736
+Costa Rica,Community,0.2501
+Czechia,Community,0.9079947368421053
+Denmark,Community,0.8158894736842105
+Estonia,Community,0.8290473684210526
+Finland,Community,0.9211526315789473
+France,Community,0.8053631578947367
+Germany,Community,0.5527315789473685
+Greece,Community,0.02641578947368421
+Hungary,Community,0.7764157894736842
+Iceland,Community,1.0001
+Ireland,Community,0.8948368421052632
+Israel,Community,0.8422052631578947
+Italy,Community,0.5316789473684207
+Japan,Community,0.5001
+Korea,Community,0.0001
+Latvia,Community,0.689573684210526
+Lithuania,Community,0.6053631578947368
+Luxembourg,Community,0.631678947368421
+Mexico,Community,0.02641578947368421
+Netherlands,Community,0.7843105263157898
+New Zealand,Community,0.798345614035088
+Norway,Community,0.868521052631579
+Poland,Community,0.8158894736842105
+Portugal,Community,0.5316789473684207
+Russia,Community,0.5527315789473685
+Slovak Republic,Community,0.833433333333333
+Slovenia,Community,0.8158894736842105
+South Africa,Community,0.6053631578947368
+Spain,Community,0.798345614035088
+Sweden,Community,0.7808017543859647
+Switzerland,Community,0.7632578947368421
+Türkiye,Community,0.3632578947368424
+United Kingdom,Community,0.6930824561403511
+United States,Community,0.7808017543859647
+Australia,Education,0.7360170305676855
+Austria,Education,0.6661844250363901
+Belgium,Education,0.5995759825327511
+Brazil,Education,0.5232441048034934
+Canada,Education,0.7133459970887919
+Chile,Education,0.5730257641921398
+Colombia,Education,0.5261553129548763
+Costa Rica,Education,0.6082877729257642
+Czechia,Education,0.6042921397379912
+Denmark,Education,0.6050781659388645
+Estonia,Education,0.6443794759825326
+Finland,Education,0.6359951965065501
+France,Education,0.651628384279476
+Germany,Education,0.7605803493449781
+Greece,Education,0.6099981077147015
+Hungary,Education,0.5767812227074236
+Iceland,Education,0.5117315998412069
+Ireland,Education,0.6973343522561862
+Israel,Education,0.5621087336244541
+Italy,Education,0.5555585152838427
+Japan,Education,1.0001
+Korea,Education,0.631803056768559
+Latvia,Education,0.5885716157205241
+Lithuania,Education,0.5849034934497815
+Luxembourg,Education,0.7992266375545851
+Mexico,Education,0.5174216885007278
+Netherlands,Education,0.8441424204616345
+New Zealand,Education,0.6097943231441048
+Norway,Education,0.6557040756914119
+Poland,Education,0.6865628820960699
+Portugal,Education,0.6458059679767103
+Russia,Education,0.585689519650655
+Slovak Republic,Education,0.6132004366812227
+Slovenia,Education,0.6134624454148472
+South Africa,Education,0.0001
+Spain,Education,0.00992532751091703
+Sweden,Education,0.6100563318777292
+Switzerland,Education,0.6001
+Türkiye,Education,0.5290956331877729
+United Kingdom,Education,0.5459515283842794
+United States,Education,0.6667666666666666
+Australia,Governance,0.5344855693348366
+Austria,Governance,0.33831871476888387
+Belgium,Governance,0.4814979706877114
+Brazil,Governance,0.3935611048478016
+Canada,Governance,0.2661653889515221
+Chile,Governance,0.011373957158962795
+Colombia,Governance,0.08014509582863587
+Costa Rica,Governance,0.2312161217587373
+Czechia,Governance,0.1838655016910936
+Denmark,Governance,0.447676099210823
+Estonia,Governance,0.2188147688838783
+Finland,Governance,0.2695475760992109
+France,Governance,0.3360639233370913
+Germany,Governance,0.34395569334836523
+Greece,Governance,0.14102446448703493
+Hungary,Governance,0.2695475760992109
+Iceland,Governance,0.403707666290868
+Ireland,Governance,0.1917572717023675
+Israel,Governance,0.2503818489289741
+Italy,Governance,0.31802559188275087
+Japan,Governance,0.08014509582863587
+Korea,Governance,0.36763100338218724
+Latvia,Governance,0.11171217587373174
+Lithuania,Governance,0.13651488162344982
+Luxembourg,Governance,0.5006636978579482
+Mexico,Governance,0.2131777903043969
+Netherlands,Governance,0.38679673055242386
+New Zealand,Governance,0.419491206313416
+Norway,Governance,0.371013190529876
+Poland,Governance,0.2627832018038331
+Portugal,Governance,0.03617666290868098
+Russia,Governance,1.0001
+Slovak Republic,Governance,0.2447448703494927
+Slovenia,Governance,0.09254644870349496
+South Africa,Governance,0.9550041713641488
+Spain,Governance,0.2988598647125141
+Sweden,Governance,0.4702240135287486
+Switzerland,Governance,0.0001
+Türkiye,Governance,0.4533130777903044
+United Kingdom,Governance,0.2684201803833145
+United States,Governance,0.2345983089064261
+Australia,Health,0.9810629865309154
+Austria,Health,0.7095601760526036
+Belgium,Health,0.721332368225687
+Brazil,Health,0.7027726057906457
+Canada,Health,1.0001
+Chile,Health,0.4752299183370453
+Colombia,Health,0.7740420935412027
+Costa Rica,Health,0.7324682256867111
+Czechia,Health,0.48636577579806983
+Denmark,Health,0.6667666666666668
+Estonia,Health,0.3690680772086117
+Finland,Health,0.6514416056845904
+France,Health,0.6006939123979216
+Germany,Health,0.5873839113373638
+Greece,Health,0.8508795100222719
+Hungary,Health,0.3909685968819602
+Iceland,Health,0.7933442464736453
+Ireland,Health,0.9101470180648358
+Israel,Health,0.8159871566443953
+Italy,Health,0.7528839643652564
+Japan,Health,0.06097602078693406
+Korea,Health,0.0001
+Latvia,Health,0.16936503340757247
+Lithuania,Health,0.16453949517446181
+Luxembourg,Health,0.6912655530809207
+Mexico,Health,0.5389517693640191
+Netherlands,Health,0.7410057164068301
+New Zealand,Health,0.9666924276169265
+Norway,Health,0.7614214550853751
+Poland,Health,0.44219354120267274
+Portugal,Health,0.2911170749814404
+Russia,Health,0.17913984162336083
+Slovak Republic,Health,0.5398178916109874
+Slovenia,Health,0.5787933927245731
+South Africa,Health,0.3553338530066817
+Spain,Health,0.7974273942093544
+Sweden,Health,0.7855491462509281
+Switzerland,Health,0.8798327394209354
+Türkiye,Health,0.5825053452115813
+United Kingdom,Health,0.7087117297698589
+United States,Health,0.8991879202460498
+Australia,Life satisfaction,0.7094023255813952
+Austria,Life satisfaction,0.750930564784053
+Belgium,Life satisfaction,0.6180401993355481
+Brazil,Life satisfaction,0.42534916943521595
+Canada,Life satisfaction,0.6734111849390917
+Chile,Life satisfaction,0.4519272425249166
+Colombia,Life satisfaction,0.45192724252491695
+Costa Rica,Life satisfaction,0.49345548172757475
+Czechia,Life satisfaction,0.7343192691029898
+Denmark,Life satisfaction,0.8173757475083054
+Estonia,Life satisfaction,0.4851498338870431
+Finland,Life satisfaction,1.0001
+France,Life satisfaction,0.5958918050941304
+Germany,Life satisfaction,0.7924588039867108
+Greece,Life satisfaction,0.29245880398671087
+Hungary,Life satisfaction,0.4020933554817275
+Iceland,Life satisfaction,0.8589039867109632
+Ireland,Life satisfaction,0.6844853820598004
+Israel,Life satisfaction,0.767541860465116
+Italy,Life satisfaction,0.543289368770764
+Japan,Life satisfaction,0.3854820598006644
+Korea,Life satisfaction,0.26588073089700986
+Latvia,Life satisfaction,0.41039900332225915
+Lithuania,Life satisfaction,0.5183724252491692
+Luxembourg,Life satisfaction,0.8173757475083054
+Mexico,Life satisfaction,0.3921265780730898
+Netherlands,Life satisfaction,0.8422926910299002
+New Zealand,Life satisfaction,0.7343192691029898
+Norway,Life satisfaction,0.750930564784053
+Poland,Life satisfaction,0.4020933554817275
+Portugal,Life satisfaction,0.32734252491694354
+Russia,Life satisfaction,0.1778408637873754
+Slovak Republic,Life satisfaction,0.5183724252491692
+Slovenia,Life satisfaction,0.46853853820598
+South Africa,Life satisfaction,0.042181949058693324
+Spain,Life satisfaction,0.5383059800664448
+Sweden,Life satisfaction,0.7730789590254706
+Switzerland,Life satisfaction,0.8173757475083054
+Türkiye,Life satisfaction,0.0001
+United Kingdom,Life satisfaction,0.6180401993355481
+United States,Life satisfaction,0.692791029900332
+Australia,Safety,0.28839182192586776
+Austria,Safety,1.0001
+Belgium,Safety,0.16091584624436162
+Brazil,Safety,0.23740143165326535
+Canada,Safety,0.4135143949794076
+Chile,Safety,0.0001
+Colombia,Safety,0.34487348499705817
+Costa Rica,Safety,0.15973914493037847
+Czechia,Safety,0.4033163169248872
+Denmark,Safety,0.49549125318689946
+Estonia,Safety,0.44842320062757396
+Finland,Safety,0.5351068640909983
+France,Safety,0.36095506962149426
+Germany,Safety,0.5615434202784859
+Greece,Safety,0.30878797803490876
+Hungary,Safety,0.3664463424200822
+Iceland,Safety,0.4970601882722102
+Ireland,Safety,0.38880366738576183
+Israel,Safety,0.44450086291429686
+Italy,Safety,0.34997252402431844
+Japan,Safety,0.8453637772112178
+Korea,Safety,0.4594057462247499
+Latvia,Safety,0.3927260050990391
+Lithuania,Safety,0.24799174347911346
+Luxembourg,Safety,0.7112198274171406
+Mexico,Safety,0.31192584820553043
+Netherlands,Safety,0.47274169444989217
+New Zealand,Safety,0.28093938027064136
+Norway,Safety,0.5904118258482056
+Poland,Safety,0.3307530692292605
+Portugal,Safety,0.47391839576387523
+Russia,Safety,0.29976660129437144
+Slovak Republic,Safety,0.3927260050990391
+Slovenia,Safety,0.5527573838007452
+South Africa,Safety,0.12443810551088447
+Spain,Safety,0.43861735634438137
+Sweden,Safety,0.4268503432045499
+Switzerland,Safety,0.7027475779564619
+Türkiye,Safety,0.1871955089233182
+United Kingdom,Safety,0.5926083349676408
+United States,Safety,0.4774484997058246
+Australia,Work-life balance,0.5134853151397011
+Austria,Work-life balance,0.3796971410006497
+Belgium,Work-life balance,0.3785925276153345
+Brazil,Work-life balance,0.2086769980506822
+Canada,Work-life balance,0.3414905133203378
+Chile,Work-life balance,0.2840506172839506
+Colombia,Work-life balance,0.8909382066276803
+Costa Rica,Work-life balance,0.8077673164392462
+Czechia,Work-life balance,0.1657920077972709
+Denmark,Work-life balance,0.03713703703703704
+Estonia,Work-life balance,0.3290798570500324
+Finland,Work-life balance,0.3608537361923327
+France,Work-life balance,0.45961916829109806
+Germany,Work-life balance,0.37300448343079917
+Greece,Work-life balance,0.37313443794671863
+Hungary,Work-life balance,0.31608440545808963
+Iceland,Work-life balance,0.44389467186484716
+Ireland,Work-life balance,0.3694957115009746
+Israel,Work-life balance,0.5452591942820012
+Italy,Work-life balance,0.37560357374918774
+Japan,Work-life balance,0.5439596491228069
+Korea,Work-life balance,0.5712500974658868
+Latvia,Work-life balance,0.059229304743339824
+Lithuania,Work-life balance,0.03193885640025991
+Luxembourg,Work-life balance,0.10081474983755684
+Mexico,Work-life balance,1.0001
+Netherlands,Work-life balance,0.30302397660818703
+New Zealand,Work-life balance,0.5524066926575698
+Norway,Work-life balance,0.32667569850552297
+Poland,Work-life balance,0.3588394411955815
+Portugal,Work-life balance,0.21517472384665365
+Russia,Work-life balance,0.0001
+Slovak Republic,Work-life balance,0.15409610136452243
+Slovenia,Work-life balance,0.2073774528914879
+South Africa,Work-life balance,0.5855450942170239
+Spain,Work-life balance,0.3484430799220272
+Sweden,Work-life balance,0.029339766081871343
+Switzerland,Work-life balance,0.00789727095516569
+Türkiye,Work-life balance,0.7465587394411956
+United Kingdom,Work-life balance,0.4960064327485379
+United States,Work-life balance,0.478722482131254

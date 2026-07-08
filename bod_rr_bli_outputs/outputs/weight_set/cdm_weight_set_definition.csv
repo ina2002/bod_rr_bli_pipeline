@@ -1,0 +1,11 @@
+﻿criterion_id,theta0,delta,gamma_theta,set_type
+Housing,0.1,0.1,3.0,budget_L1_around_nominal_weight
+Income,0.1,0.1,3.0,budget_L1_around_nominal_weight
+Jobs,0.1,0.1,3.0,budget_L1_around_nominal_weight
+Community,0.1,0.1,3.0,budget_L1_around_nominal_weight
+Education,0.1,0.1,3.0,budget_L1_around_nominal_weight
+Governance,0.1,0.1,3.0,budget_L1_around_nominal_weight
+Health,0.1,0.1,3.0,budget_L1_around_nominal_weight
+Life satisfaction,0.1,0.1,3.0,budget_L1_around_nominal_weight
+Safety,0.1,0.1,3.0,budget_L1_around_nominal_weight
+Work-life balance,0.1,0.1,3.0,budget_L1_around_nominal_weight

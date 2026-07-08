@@ -1,0 +1,11 @@
+﻿criterion_id,source_columns,n_source_columns,aggregation,eps_shift,dropped_constant_or_missing
+Housing,"[""Housing""]",1,equal average of normalized sub-indicators,0.0001,[]
+Income,"[""Income""]",1,equal average of normalized sub-indicators,0.0001,[]
+Jobs,"[""Jobs""]",1,equal average of normalized sub-indicators,0.0001,[]
+Community,"[""Community""]",1,equal average of normalized sub-indicators,0.0001,[]
+Education,"[""Education""]",1,equal average of normalized sub-indicators,0.0001,[]
+Governance,"[""Civic Engagement""]",1,equal average of normalized sub-indicators,0.0001,[]
+Health,"[""Health""]",1,equal average of normalized sub-indicators,0.0001,[]
+Life satisfaction,"[""Life Satisfaction""]",1,equal average of normalized sub-indicators,0.0001,[]
+Safety,"[""Safety""]",1,equal average of normalized sub-indicators,0.0001,[]
+Work-life balance,"[""Work-Life Balance""]",1,equal average of normalized sub-indicators,0.0001,[]
